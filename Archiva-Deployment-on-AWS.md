@@ -72,7 +72,9 @@ echo ECS_CLUSTER=brainard-archiva >> /etc/ecs/ecs.config
 We use our launch configuration to create an [Auto Scaling Group](https://aws.amazon.com/autoscaling/).  This allows Amazon to start and stop instances automatically for us.  Our group is simple, it just makes sure that one instance is running, and starts a new instance in case the first one fails.
 
 # Elastic IP and DNS / Route53
-The server IP address <http://52.32.77.154> is an Amazon [Elastic IP](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/elastic-ip-addresses-eip.html).  This means we can assign the address to any instance we want.  This is good because it will allow us to do maintenance and shuffle things around behind the scenes, yet users will be able to keep the same address.
+The server IP address <http://52.32.77.154> is an Amazon [Elastic IP](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/elastic-ip-addresses-eip.html) which we can assign to any running container.
+
+This is a good thing because it will allow us to do maintenance and shuffle things around behind the scenes, yet users will be able to keep the same address.
 
 We could take this a step further by giving this IP address a memorable DNS name.  Amazon would make this easy with a service called [Route53](http://docs.aws.amazon.com/gettingstarted/latest/swh/getting-started-configure-route53.html).
 
