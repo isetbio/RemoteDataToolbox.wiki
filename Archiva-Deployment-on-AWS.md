@@ -21,9 +21,23 @@ Here is the [DockerHub project](https://hub.docker.com/r/ninjaben/archiva-docker
 Our Dockerfile configures Docker to separate the Archiva binaries from the project-specific config and data.  This makes it possible to mount in a volume of project-specific config and data at container launch time.  This should make the deployment easier to maintain, back up, and [scale horizontally](http://stackoverflow.com/questions/5401992/what-does-scale-horizontally-and-scale-vertically-mean), if we need to do these things.
 
 # Elastic Container Service
-Since we are using a Docker container, we can deploy the server via Amazon's [Elastic Container Service](http://docs.aws.amazon.com/AmazonECS/latest/developerguide/ECS_GetStarted.html).  This is a way to run Docker containers through  
+Since we are using a Docker container, we can deploy the server via Amazon's [Elastic Container Service](http://docs.aws.amazon.com/AmazonECS/latest/developerguide/ECS_GetStarted.html).
+
+This lets us declare our configuration in files: the Docker file which defines our Archiva Docker image, and some JSON (see below) which tells Amazon how to launch a running instance.
+
+Declaring our configuration in files is nice.  It helps us avoid writing and remembering to update home brewed documentation of the form "Click this, then you should see this, then type this..."
 
 # Elastic Block Storage
+We set up our Archiva Docker image to separate the Archiva binaries from our project-specific configuration and data.  We put this configuration and Data on an [EBS](https://aws.amazon.com/ebs/) volume.  This is a volume that lives on Amazon, which is separate from any specific running container.
+
+To make backups of our server, we can take snapshots of our EBS volume.  Amazon stores these backups on [S3](https://aws.amazon.com/s3/).
+
+We can use these snapshots when we spin up new Archiva instances.  We just have to attach the volume to the container at launch time.  See JSON below for some details.  There are several cases when we may want to do this:
+ * routine maintenance
+ * if we want to scale out the service to make it more available
+ * if we want to replicate the data across [Availability Regions](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/using-regions-availability-zones.html).
+
+# Elastic Compute Cloud Launch Configuration and Auto Scaling Group
 
 # Elastic IP and DNS / Route53
 
