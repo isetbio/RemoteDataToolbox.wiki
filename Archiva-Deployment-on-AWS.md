@@ -28,7 +28,7 @@ We are deploying Archiva via Docker.  Here is the [Dockerfile on GitHub](https:/
 
 Here is the [DockerHub project](https://hub.docker.com/r/ninjaben/archiva-docker/), which automatically builds Docker images based on the GitHub repository and makes them available to the public.
 
-Our Dockerfile configures Docker to separate the Archiva binaries from the project-specific config and data.  This makes it possible to mount in a volume of project-specific config and data at container launch time.  This should make the deployment easier to maintain, back up, and [scale horizontally](http://stackoverflow.com/questions/5401992/what-does-scale-horizontally-and-scale-vertically-mean), if we need to do these things.
+Our Dockerfile configuration separates the Archiva binaries from our project-specific Archiva config and data.  This makes it possible to mount in a volume of config and data at container launch time.  This should make the deployment easier to maintain, back up, and scale.
 
 # Elastic Container Service
 Since we are using a Docker container, we can deploy the server via Amazon's [Elastic Container Service](http://docs.aws.amazon.com/AmazonECS/latest/developerguide/ECS_GetStarted.html).
