@@ -12,7 +12,7 @@ Visit the server with your browser: <http://52.32.77.154>.  As a guest, you can 
 # Expected Costs
 We should expect significant costs from our running container instance and from our EBS storage.
 
-Our container instance runs in an `m4.large` instance.  In the `us-west-2` region, this instance type costs $0.126 / hour, or $92 / month.  We could scale this up or down as needed.
+We are running an `m4.large` container instance.  In the `us-west-2` region, this instance type costs $0.126 / hour, or $92 / month.  We could scale this up or down as needed.
 
 We are using a general-purpose EBS volume which costs $0.10 / GB-month.  Currently our volume is 100GB, or $10 / month.  We may eventually scale up to 1TB, or $100 / month.
 
