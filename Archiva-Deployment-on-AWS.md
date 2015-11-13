@@ -53,9 +53,7 @@ Amazon takes care of launching our Docker image into a running container.  We ha
 ## Launch Configuration
 We define these things in a [Launch Configuration](http://docs.aws.amazon.com/AutoScaling/latest/DeveloperGuide/WorkingWithLaunchConfig.html).  This is a template from which Amazon can launch one or more instances.
 
-Most of our launch configuration is based on the [official documentation](For more about 
-http://docs.aws.amazon.com/AmazonECS/latest/developerguide/launch_container_instance.html
-) for launching instances to work with ECS.
+Most of our launch configuration is based on the [official documentation](http://docs.aws.amazon.com/AmazonECS/latest/developerguide/launch_container_instance.html) for launching ECS container instances.
 Some highlights of our launch configuration:
  - uses a medium-sized [m4.large](https://aws.amazon.com/ec2/instance-types/) instance type
  - attaches an EBS volume to the instance at `/dev/sdf`, based on a snapshot of our Archiva config and data volume
