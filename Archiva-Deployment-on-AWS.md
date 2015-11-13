@@ -6,7 +6,9 @@ Here are some notes about the deployment and how it works.  I (benjamin.heasly@g
  * anyone who wants to set up an Archiva server to work with Remote Data Toolbox, or any other reason!
 
 # The Server
-Visit the server with your browser: http://52.32.77.154.  As a guest, you can browse any of the repositories.  If you have an admin account, you can do more.
+Visit the server with your browser: <http://52.32.77.154>.  As a guest, you can browse any of the repositories.  If you have an admin account, you can do more.
+
+# Expected Costs
 
 # Amazon Web Services
 The server is running on [AWS](https://aws.amazon.com/).  We chose AWS because we are already using AWS for other work at the [Brainard Lab](https://color.psych.upenn.edu/), and we already had the account set up.  Please contact Ben (benjamin.heasly@gmail.com) or David (brainard@psych.upenn.edu) if you are a team member who needs credentials to access the account.
@@ -63,8 +65,44 @@ echo ECS_CLUSTER=brainard-archiva >> /etc/ecs/ecs.config
 ```
 
 # Elastic IP and DNS / Route53
+The server IP address <http://52.32.77.154> is an Amazon [Elastic IP](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/elastic-ip-addresses-eip.html).  This means we can assign the address to any instance we want.  This is good because it will allow us to do maintenance and shuffle things around behind the scenes, yet users will be able to keep the same address.
+
+We could take this a step further by giving this IP address a memorable DNS name.  Amazon would make this easy with a service called [Route53](http://docs.aws.amazon.com/gettingstarted/latest/swh/getting-started-configure-route53.html). 
 
 # Regions and Availability
+Currently our EBS volume and container instance are located in Amazon's `us-west-21 [Region](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/using-regions-availability-zones.html).  This means the web access and data transfers are available to the world, but optimized for users located on the US West Coast.
+
+This may be sufficient.  Or, we might wish to optimize access in additional geographic regions by replicating the data across regions.  There is no single "right way" to do this, and Amazon does not do this automatically.
+
+We have at least two replication options to choose from: low-level replication using AWS, or high-level replication using Archiva.
+
+## Low-level Replication Using AWS
+Amazon allows us to copy our Archiva EBS volume across regions.  We could do use cross-region EBS copies to set up running containers in different regions.
+
+Pros:
+ - keeps our Archiva config simple and uniform across regions
+ - users never have to wait for data to move across regions
+
+Cons:
+ - we have to periodically perform the cross-region copies replication
+ - probably need one region to be the official source of truth, where users may do uploads
+ - probably need to treat servers in other regions as read-only
+ - replication will squash uploads in other regions
+
+## High-level Replication Using Archiva
+Archiva servers can act as proxies for other Archiva servers.  If a requested artifact is missing from a given server, it can ask another server for the same artifact.  We could set up Archiva servers in multiple regions and configure them as proxies of each other. 
+
+Pros:
+ - artifacts copied across regions on demand, only as needed
+ - users could upload to whichever server is closest to them
+ - we don't have to do anything periodically
+
+Cons:
+ - our Archiva configuration could get complex because each server would need to know about the others
+ - each Archiva server would have its own "precious" configuration
+ - first time an artifact is copied across a region, user would have to wait for transfer
+
+I don't know which option is better.  We may have to live and learn.
 
 # Appendix: ECS task definition JSON
 For reference, here is the JSON which tells AWS how to launch our Docker container.
