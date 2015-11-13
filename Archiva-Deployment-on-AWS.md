@@ -95,8 +95,8 @@ Pros:
  - users never have to wait for data to move across regions
 
 Cons:
- - we have to periodically perform the cross-region copies replication
- - probably need one region to be the official source of truth, where users may do uploads
+ - we have to periodically perform the cross-region replication
+ - probably need one region to be the official source of truth, where users may send uploads
  - probably need to treat servers in other regions as read-only
  - replication will squash uploads in other regions
 
