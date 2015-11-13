@@ -10,7 +10,9 @@ Here are some notes about the deployment and how it works.  I (benjamin.heasly@g
 Visit the server with your browser: <http://52.32.77.154>.  As a guest, you can browse any of the repositories.  If you have an admin account, you can do more.
 
 # Amazon Web Services
-The server is running on [AWS](https://aws.amazon.com/).  We chose AWS because we are already using AWS for other work at the [Brainard Lab](https://color.psych.upenn.edu/), and we already had the account set up.  Please contact Ben (benjamin.heasly@gmail.com) or David (brainard@psych.upenn.edu) if you are a team member who needs credentials to access the account.
+The server is running on [AWS](https://aws.amazon.com/).  We chose AWS because we are already using AWS for other work at the [Brainard Lab](https://color.psych.upenn.edu/), and we already had the account set up.
+
+Please contact Ben (benjamin.heasly@gmail.com) or David (brainard@psych.upenn.edu) if you are a team member and you need credentials to access the account.
 
 [Google Cloud Computing](https://cloud.google.com/) would have been a good alternative to AWS, which we happened not to pursue.
 
@@ -45,7 +47,7 @@ This lets us declare our configuration in files: the Docker file which defines o
 Declaring our configuration in files is a good thing.  It helps us avoid writing and maintaining home brewed documentation of the form "Click this, then you should see this, then type this, etc."
 
 # Elastic Block Storage
-We set up our Archiva Docker image to separate the Archiva binaries from our project-specific configuration and data.  We put this configuration and Data on an [EBS](https://aws.amazon.com/ebs/) volume.  This is a volume that lives on Amazon, which can be attached and detached from running containers.
+We set up our Archiva Docker image to separate the Archiva binaries from our project-specific configuration and data.  We put this configuration and data on an [EBS](https://aws.amazon.com/ebs/) volume.  This is a volume that lives on Amazon, which can be attached and detached from running containers.
 
 To make backups of our server, we can take snapshots of our EBS volume.  Amazon stores these backups on [S3](https://aws.amazon.com/s3/).
 
