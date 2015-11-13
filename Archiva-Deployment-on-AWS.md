@@ -60,7 +60,7 @@ http://docs.aws.amazon.com/AmazonECS/latest/developerguide/launch_container_inst
 Some highlights of our launch configuration:
  - uses a medium-sized [m4.large](https://aws.amazon.com/ec2/instance-types/) instance type
  - attaches an EBS volume to the instance at `/dev/sdf`, based on a snapshot of our Archiva config and data volume
- - uses a custom [AMI](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/AMIs.html) which extends the official ECS-optimized AMI to also mount our `/dev/sdf` device at `/var/archiva`.  
+ - uses a custom [AMI](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/AMIs.html) which extends the official ECS-optimized AMI to also [mount our `/dev/sdf` device at `/var/archiva`](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ebs-using-volumes.html).  
  - uses our `ecsInstanceRole` [IAM role](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/iam-roles-for-amazon-ec2.html), which allows the instance to work with the Elastic Container Service.
  - defines some "user data" which allows the instance to connect itself to our Elastic Container Service. 
 
