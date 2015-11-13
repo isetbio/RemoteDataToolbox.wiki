@@ -9,6 +9,11 @@ Here are some notes about the deployment and how it works.  I (benjamin.heasly@g
 # The Server
 Visit the server with your browser: <http://52.32.77.154>.  As a guest, you can browse any of the repositories.  If you have an admin account, you can do more.
 
+# Amazon Web Services
+The server is running on [AWS](https://aws.amazon.com/).  We chose AWS because we are already using AWS for other work at the [Brainard Lab](https://color.psych.upenn.edu/), and we already had the account set up.  Please contact Ben (benjamin.heasly@gmail.com) or David (brainard@psych.upenn.edu) if you are a team member who needs credentials to access the account.
+
+[Google Cloud Computing](https://cloud.google.com/) would have been a good alternative to AWS, which we happened not to pursue.
+
 # Expected Costs
 We should expect significant costs from our running container instance and from our EBS storage.
 
@@ -17,11 +22,6 @@ We are running an `m4.large` container instance.  In the `us-west-2` region, thi
 We are using a general-purpose EBS volume which costs $0.10 / GB-month.  Currently our volume is 100GB, or $10 / month.  We may eventually scale up to 1TB, or $100 / month.
 
 So we should expect to pay up to $200 / month.  This may be less, depending on our instance utilization rate and actual storage usage.
-
-# Amazon Web Services
-The server is running on [AWS](https://aws.amazon.com/).  We chose AWS because we are already using AWS for other work at the [Brainard Lab](https://color.psych.upenn.edu/), and we already had the account set up.  Please contact Ben (benjamin.heasly@gmail.com) or David (brainard@psych.upenn.edu) if you are a team member who needs credentials to access the account.
-
-[Google Cloud Computing](https://cloud.google.com/) would have been a good alternative to AWS, which we happened not to pursue.
 
 # Overview Diagram
 I attempted to use standard AWS components wherever possible, and to avoid idiosyncratic choices, shell scripts, secret facts that only I remember, etc.  I hope that as a result, reading the AWS documentation is sufficient to understand the deployment.
