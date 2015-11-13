@@ -81,7 +81,7 @@ We could take this a step further by giving this IP address a memorable DNS name
 If we replicate our server across regions, we can also use Route53 [geographic routing](http://docs.aws.amazon.com/Route53/latest/DeveloperGuide/routing-policy.html#routing-policy-geo) to automatically route users to the server closest to them.
 
 # Regions and Availability
-Currently our EBS volume and container instance are located in Amazon's `us-west-21 [Region](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/using-regions-availability-zones.html).  This means the web access and data transfers are available to the world, but optimized for users located on the US West Coast.
+Currently our EBS volume and container instance are located in Amazon's `us-west-2` [Region](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/using-regions-availability-zones.html).  This means the web access and data transfers are available to the world, but optimized for users located on the US West Coast.
 
 This may be sufficient.  Or, we might wish to optimize access in additional geographic regions by replicating the data across regions.  There is no single "right way" to do this, and Amazon does not do this automatically.
 
