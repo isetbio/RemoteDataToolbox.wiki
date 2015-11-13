@@ -125,7 +125,7 @@ Cons:
 I don't know which option is better.  We may have to live and learn.
 
 # Appendix: task definition JSON
-For reference, here is the JSON which tells AWS how to launch our Docker image into a running container.
+For reference, here is the JSON which tells ECS how to launch our Docker image into a running container.
 
 Key parts:
  * `image` points at our [`ninjaben/archiva-docker`](https://hub.docker.com/r/ninjaben/archiva-docker/) DockerHub project.
