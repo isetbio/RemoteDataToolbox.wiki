@@ -34,10 +34,33 @@ To make backups of our server, we can take snapshots of our EBS volume.  Amazon 
 
 We can use these snapshots when we spin up new Archiva instances.  We just have to attach the volume to the container at launch time.  See JSON below for some details.  There are several cases when we may want to do this:
  * routine maintenance
- * if we want to scale out the service to make it more available
+ * if we want to scale the service with bigger or more instances
  * if we want to replicate the data across [Availability Regions](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/using-regions-availability-zones.html).
 
 # Elastic Compute Cloud Launch Configuration and Auto Scaling Group
+Amazon takes care of launching our Docker image into a running container.  We have to define the type and configuration of [EC2](https://aws.amazon.com/ec2/) instance which runs the container.
+
+We define these things in an [Launch Configuration](http://docs.aws.amazon.com/AutoScaling/latest/DeveloperGuide/WorkingWithLaunchConfig.html).  This is a template from which Amazon can launch one or more instances.
+
+We use our launch configuration to create an [Auto Scaling Group](https://aws.amazon.com/autoscaling/).  This allows Amazon to start and stop instances automatically for us.  Our group is simple, it just makes sure that one instance is running, and starts a new instance in case the first one fails.
+
+
+Most of our launch configuration is based on the [official documentation](For more about 
+http://docs.aws.amazon.com/AmazonECS/latest/developerguide/launch_container_instance.html
+) for launching instances to work with ECS.
+Some highlights of our launch configuration:
+ - uses a medium-sized [m4.large](https://aws.amazon.com/ec2/instance-types/) instance type
+ - attaches an EBS volume to the instance at `/dev/sdf`, based on a snapshot of our Archiva config and data volume
+ - uses a custom [AMI](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/AMIs.html) which extends the official ECS-optimized AMI to also mount our `/dev/sdf` device at `/var/archiva`.  
+ - uses our `ecsInstanceRole` [IAM role](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/iam-roles-for-amazon-ec2.html), which allows the instance to work with the Elastic Container Service.
+ - defines some "user data" which allows the instance to connect itself to our Elastic Container Service. 
+
+The "user data" tells the instance to attach itself to our `brainard-archiva` ECS cluster.
+```
+#!/bin/bash
+rm -f /var/lib/ecs/data/*
+echo ECS_CLUSTER=brainard-archiva >> /etc/ecs/ecs.config
+```
 
 # Elastic IP and DNS / Route53
 
