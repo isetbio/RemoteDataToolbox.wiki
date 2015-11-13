@@ -23,6 +23,13 @@ The server is running on [AWS](https://aws.amazon.com/).  We chose AWS because w
 
 [Google Cloud Computing](https://cloud.google.com/) would have been a good alternative to AWS, which we happened not to pursue.
 
+# Overview Diagram
+I attempted to use standard AWS components wherever possible, and to avoid idiosyncratic choices, shell scripts, secret facts that only I remember, etc.  I hope that as a result, reading the AWS documentation is sufficient to understand the deployment.
+
+But there's still a lot of AWS jargon involved, like "Elastic this" and "Elastic that".  Here is an overview diagram which may help the reader deal with the jargon below.
+
+![AWS and Web components of Archiva deployment](https://ac8bb3f99e28885d2d1e2b3d8576384887941254.googledrive.com/host/0By_7CECoMT24Mk5XVV95UlB3VEk/archiva-aws-deployment.png)
+
 # Docker
 We are deploying Archiva via Docker.  Here is the [Dockerfile on GitHub](https://github.com/benjamin-heasly/archiva-docker).
 
