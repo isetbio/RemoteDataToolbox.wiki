@@ -54,7 +54,7 @@ To make backups of our server, we can take snapshots of our EBS volume.  Amazon 
 We can use these snapshots when we spin up new Archiva instances.  We just have to attach the volume to the container at launch time.  See JSON below for some details.  There are several cases when we may want to do this:
  * routine maintenance
  * if we want to scale the service with bigger or more instances
- * if we want to replicate the data across [Availability Regions](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/using-regions-availability-zones.html).
+ * if we want to replicate the data across [Availability Regions](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/using-regions-availability-zones.html)
 
 # Elastic Compute Cloud
 Amazon takes care of launching our Docker image into a running container.  We have to define the type and configuration of [EC2](https://aws.amazon.com/ec2/) instance which runs the container.
