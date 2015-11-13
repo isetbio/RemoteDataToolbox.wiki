@@ -24,7 +24,7 @@ The server is running on [AWS](https://aws.amazon.com/).  We chose AWS because w
 [Google Cloud Computing](https://cloud.google.com/) would have been a good alternative to AWS, which we happened not to pursue.
 
 # Docker
-We are Deploying Archiva via Docker.  Here is the [Dockerfile on GitHub](https://github.com/benjamin-heasly/archiva-docker).
+We are deploying Archiva via Docker.  Here is the [Dockerfile on GitHub](https://github.com/benjamin-heasly/archiva-docker).
 
 Here is the [DockerHub project](https://hub.docker.com/r/ninjaben/archiva-docker/), which automatically builds Docker images based on the GitHub repository and makes them available to the public.
 
