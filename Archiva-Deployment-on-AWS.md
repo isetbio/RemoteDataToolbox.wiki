@@ -51,7 +51,7 @@ We can use these snapshots when we spin up new Archiva instances.  We just have 
 Amazon takes care of launching our Docker image into a running container.  We have to define the type and configuration of [EC2](https://aws.amazon.com/ec2/) instance which runs the container.
 
 ## Launch Configuration
-We define these things in an [Launch Configuration](http://docs.aws.amazon.com/AutoScaling/latest/DeveloperGuide/WorkingWithLaunchConfig.html).  This is a template from which Amazon can launch one or more instances.
+We define these things in a [Launch Configuration](http://docs.aws.amazon.com/AutoScaling/latest/DeveloperGuide/WorkingWithLaunchConfig.html).  This is a template from which Amazon can launch one or more instances.
 
 Most of our launch configuration is based on the [official documentation](For more about 
 http://docs.aws.amazon.com/AmazonECS/latest/developerguide/launch_container_instance.html
