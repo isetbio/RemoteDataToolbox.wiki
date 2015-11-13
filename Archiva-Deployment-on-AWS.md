@@ -115,10 +115,11 @@ Cons:
 
 I don't know which option is better.  We may have to live and learn.
 
-# Appendix: ECS task definition JSON
-For reference, here is the JSON which tells AWS how to launch our Docker container.
+# Appendix: task definition JSON
+For reference, here is the JSON which tells AWS how to launch our Docker image into a running container.
 
 Key parts:
+ * `image` points at our [`ninjaben/archiva-docker`](https://hub.docker.com/r/ninjaben/archiva-docker/) DockerHub project.
  * `portMappings` tells AWS to make the server available to the public at the default HTTP port `80`.
  * `volumes` and `mountPoints` make our EBS volume available inside the running Docker container.
 
