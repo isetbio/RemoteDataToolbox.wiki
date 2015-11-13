@@ -47,13 +47,11 @@ We can use these snapshots when we spin up new Archiva instances.  We just have 
  * if we want to scale the service with bigger or more instances
  * if we want to replicate the data across [Availability Regions](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/using-regions-availability-zones.html).
 
-# Elastic Compute Cloud Launch Configuration and Auto Scaling Group
+# Elastic Compute Cloud
 Amazon takes care of launching our Docker image into a running container.  We have to define the type and configuration of [EC2](https://aws.amazon.com/ec2/) instance which runs the container.
 
+## Launch Configuration
 We define these things in an [Launch Configuration](http://docs.aws.amazon.com/AutoScaling/latest/DeveloperGuide/WorkingWithLaunchConfig.html).  This is a template from which Amazon can launch one or more instances.
-
-We use our launch configuration to create an [Auto Scaling Group](https://aws.amazon.com/autoscaling/).  This allows Amazon to start and stop instances automatically for us.  Our group is simple, it just makes sure that one instance is running, and starts a new instance in case the first one fails.
-
 
 Most of our launch configuration is based on the [official documentation](For more about 
 http://docs.aws.amazon.com/AmazonECS/latest/developerguide/launch_container_instance.html
@@ -71,6 +69,9 @@ The "user data" tells the instance to attach itself to our `brainard-archiva` EC
 rm -f /var/lib/ecs/data/*
 echo ECS_CLUSTER=brainard-archiva >> /etc/ecs/ecs.config
 ```
+
+## Auto Scaling Group
+We use our launch configuration to create an [Auto Scaling Group](https://aws.amazon.com/autoscaling/).  This allows Amazon to start and stop instances automatically for us.  Our group is simple, it just makes sure that one instance is running, and starts a new instance in case the first one fails.
 
 # Elastic IP and DNS / Route53
 The server IP address <http://52.32.77.154> is an Amazon [Elastic IP](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/elastic-ip-addresses-eip.html).  This means we can assign the address to any instance we want.  This is good because it will allow us to do maintenance and shuffle things around behind the scenes, yet users will be able to keep the same address.
