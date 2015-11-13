@@ -84,7 +84,7 @@ This may be sufficient.  Or, we might wish to optimize access in additional geog
 We have at least two replication options to choose from: low-level replication using AWS, or high-level replication using Archiva.
 
 ## Low-level Replication Using AWS
-Amazon allows us to copy our Archiva EBS volume across regions.  We could do use cross-region EBS copies to set up running containers in different regions.
+Amazon allows us to [copy our Archiva EBS volume across regions](https://aws.amazon.com/blogs/aws/ebs-snapshot-copy/).  We could do use cross-region EBS copies to set up running containers in different regions.
 
 Pros:
  - keeps our Archiva config simple and uniform across regions
