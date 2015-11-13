@@ -121,7 +121,7 @@ For reference, here is the JSON which tells AWS how to launch our Docker image i
 Key parts:
  * `image` points at our [`ninjaben/archiva-docker`](https://hub.docker.com/r/ninjaben/archiva-docker/) DockerHub project.
  * `portMappings` tells AWS to make the server available to the public at the default HTTP port `80`.
- * `volumes` and `mountPoints` make our EBS volume available inside the running Docker container.
+ * `volumes` and `mountPoints` make configuration and data contained on our attached EBS volume available to Archiva inside the container.
 
 The rest is more or less default.
 
