@@ -4,7 +4,7 @@ Here are some notes about the deployment and how it works.  I (benjamin.heasly@g
  * isetbio team members who want to know what's up
  * other isetbio admins who might need to work on the server
  * myself a year from now, so I can remember how I figured all this out
- * anyone else who wants to set up an Archiva server to work with Remote Data Toolbox, or similar
+ * anyone else who wants to set up a similar Archiva server
 
 # The Server
 Visit the server with your browser: <http://52.32.77.154>.  As a guest, you can browse any of the repositories.  If you have an admin account, you can do more.
