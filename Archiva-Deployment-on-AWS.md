@@ -35,7 +35,7 @@ Since we are using a Docker container, we can deploy the server via Amazon's [El
 
 This lets us declare our configuration in files: the Docker file which defines our Archiva Docker image, and some JSON (see below) which tells Amazon how to launch a running instance.
 
-Declaring our configuration in files is nice.  It helps us avoid writing and remembering to update home brewed documentation of the form "Click this, then you should see this, then type this..."
+Declaring our configuration in files is a good thing.  It helps us avoid writing and remembering to update home brewed documentation of the form "Click this, then you should see this, then type this..."
 
 # Elastic Block Storage
 We set up our Archiva Docker image to separate the Archiva binaries from our project-specific configuration and data.  We put this configuration and Data on an [EBS](https://aws.amazon.com/ebs/) volume.  This is a volume that lives on Amazon, which is separate from any specific running container.
