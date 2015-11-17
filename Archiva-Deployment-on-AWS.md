@@ -124,7 +124,7 @@ Cons:
 
 I don't know which option is better.  We may have to live and learn.
 
-# Appendix: task definition JSON
+# Appendix A: task definition JSON
 For reference, here is the JSON which tells ECS how to launch our Docker image into a running container.
 
 Key parts:
@@ -191,4 +191,34 @@ The rest is more or less default.
   ],
   "family": "brainard-archiva"
 }
+```
+
+# Appendix B: Jetty email config XML
+I configured email sending for the Archiva server.  I used Googles free [smtp service](https://support.google.com/a/answer/176600?hl=en).
+
+This config is not part of the Archiva Docker image because it includes a [Google app password](https://support.google.com/accounts/answer/185833?hl=en) from my personal Google account.
+
+`/var/archiva/conf/jetty.xml`
+```
+  <New id="validation_mail" class="org.eclipse.jetty.plus.jndi.Resource">
+    <Arg>mail/Session</Arg>
+    <Arg>
+      <New class="org.eclipse.jetty.jndi.factories.MailSessionReference">
+        <Set name="user">***</Set>
+        <Set name="password">***</Set>
+        <Set name="properties">
+          <New class="java.util.Properties">
+            <Put name="mail.user">***</Put>
+            <Put name="mail.password">***</Put>
+            <Put name="mail.smtp.host">smtp.gmail.com</Put>
+            <Put name="mail.transport.protocol">smtp</Put>
+            <Put name="mail.smtp.port">587</Put>
+            <Put name="mail.smtp.auth">true</Put>
+            <Put name="mail.smtp.starttls.enable">true</Put>
+            <Put name="mail.debug">true</Put>
+          </New>
+        </Set>
+      </New>
+    </Arg>
+  </New>
 ```
