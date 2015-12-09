@@ -20,7 +20,7 @@ Then add the `RemoteDataToolbox` folder and sub-folders to your Matlab path.  Th
 ## Run Remote Data Toolbox Included Demos
 There are 4 example scripts you can read and run.  These live in the `RemoteDataToolbox/examples` folder.
 
-`brainard-archiva/rdtExamplePublishData.m` shows how you can create some data locally (in this case an RGB image), upload it to our <a href="http://52.32.77.154/#browse~demo-repository">demo repository</a>, and view the data in your web browser.
+`brainard-archiva/rdtExamplePublishData.m` shows how you can create some data locally, upload it to our <a href="http://52.32.77.154/#browse~demo-repository">demo repository</a>, and view the data in your web browser.  This example uses image data, so it's easy to view.
 
 `brainard-archiva/rdtExampleReadData.m` follows the previous.  It shows how you can download data from our demo repository -- in this case the image you just created.
 
@@ -50,7 +50,7 @@ git checkout rdtValidation
 Then add the `isetbio` and `UnitTestToolbox` folders and sub-folders to your Matlab path if you haven't already.
 
 ## Run isetbio Full Validation via Remote Data Toolbox
-We now have isetbio "full" and "fast" validation data hosted in our own [isetbio repository](http://52.32.77.154/#browse~isetbio/validation).
+We now have isetbio "full" and "fast" validation data hosted in our own <a href="http://52.32.77.154/#browse~isetbio/validation">isetbio repository</a>.
 
 We also have to option of configuring the Unit Test Toolbox to fetch data from this repository on demand, instead looking in a local folder managed by Dropbox.  This configuration appears in the [ieSetUnitTestPreferencesTemplate](https://github.com/isetbio/isetbio/blob/rdtValidation/validation/ieSetUnitTestPreferencesTemplate.m) script.
 
