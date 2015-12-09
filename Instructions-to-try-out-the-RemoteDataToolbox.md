@@ -75,12 +75,13 @@ ieValidateFullAll
 
 This may take a couple minutes and should produce lots of output.  For various reasons, not every test may pass.  But you should see some tests passing with `FAST` and `FULL` validation, indicating that the toolboxes successfully fetched data from our remote repository.  For example:
 ```
-[ 20] 'v_wvfSpatialSampling': ........................................ Internal validation: PASSED ; Runtime status: NO EXCEPTION RAISED ; Fast validation: PASSED ; Full validation: PASSED ; 
+[ 20] 'v_wvfSpatialSampling': ... Internal validation: PASSED ; Runtime status: NO EXCEPTION RAISED ; Fast validation: PASSED ; Full validation: PASSED ; 
 ```
 
 You should also see various urls in the test output which point at our remote repository.  For example:
 ```
 Ground truth url : http:/52.32.77.154/repository/isetbio/validation/fast/wavefront/wvfSpatialSampling
+-----------------------------------------------------------------------------------------------------
 Ground truth url : http:/52.32.77.154/repository/isetbio/validation/full/wavefront/wvfSpatialSampling
 ```
 You can visit these urls in your browser:
