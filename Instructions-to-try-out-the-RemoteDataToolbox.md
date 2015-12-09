@@ -62,7 +62,7 @@ Here are configuration highlights:
 'remoteDataToolboxConfig', 'isetbio', ...
 ```
 
-`useRemoteDataToolbox` tells Unit Test Toolbox fetch data from our remote repository instead of looking in a local folder.  `remoteDataToolboxConfig` tells the Remote Data Toolbox the name of a [JSON file](https://github.com/isetbio/isetbio/blob/rdtValidation/validation/rdt-config-isetbio.json) with details about our repository.
+`useRemoteDataToolbox` tells Unit Test Toolbox to fetch data from our remote repository instead of looking in a local folder.  `remoteDataToolboxConfig` tells the Remote Data Toolbox the name of a [JSON file](https://github.com/isetbio/isetbio/blob/rdtValidation/validation/rdt-config-isetbio.json) with details about our repository.
 
 When using the Remote Data Toolbox, we can omit `alternateFastDataDir` and `alternateFullDataDir` because we are not using a local data folder.
 
