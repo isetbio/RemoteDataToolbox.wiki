@@ -20,17 +20,13 @@ Then add the `RemoteDataToolbox` folder and sub-folders to your Matlab path.  Th
 ## Run Remote Data Toolbox Included Demos
 There are 4 example scripts you can read and run.  These live in the `RemoteDataToolbox/examples` folder.
 
-##### `brainard-archiva/rdtExamplePublishData.m`
-This example shows how you can create an image locally, upload it to our [demo repository](http://52.32.77.154/#browse~demo-repository), and view the data in your web browser.
+`brainard-archiva/rdtExamplePublishData.m` shows how you can create some data locally (in this case an RGB image), upload it to our [demo repository](http://52.32.77.154/#browse~demo-repository), and view the data in your web browser.
 
-##### `brainard-archiva/rdtExampleReadData.m`
-This example follows the previous.  It shows how you can download data from our demo repository -- in this case the image you just created.
+`brainard-archiva/rdtExampleReadData.m` follows the previous.  It shows how you can download data from our demo repository -- in this case the image you just created.
 
-##### `brainard-archiva/rdtExampleQueryRepository.m`
-This example shows how you can use the Remote Data Toolbox to list and query artifacts that live in our demo repository.
+`brainard-archiva/rdtExampleQueryRepository.m` shows how you can use the Remote Data Toolbox to list and query artifacts that live in our demo repository.
 
-##### `maven-central/rdtExampleMavenCentral.m`
-This example shows that Remote Data Toolbox can access other data repositories, not just our own server.  In this case it accesses a repository called "Maven Central" which stores lots of open-source Java stuff.
+`maven-central/rdtExampleMavenCentral.m` shows that Remote Data Toolbox can access other data repositories, not just our own server.  In this case it accesses a repository called "Maven Central" which stores lots of open-source Java stuff.
 
 ## Get isetbio and Unit Test Toolbox
 We have versions of [isetbio](https://github.com/isetbio/isetbio/tree/rdtValidation) and the [Unit Tests Toolbox](https://github.com/isetbio/UnitTestToolbox/tree/rdtValidation) modified slightly to work with the Remote Data Toolbox.  These live in branches called `rdtValidation`.
