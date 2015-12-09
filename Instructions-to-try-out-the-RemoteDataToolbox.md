@@ -20,7 +20,7 @@ Then add the `RemoteDataToolbox` folder and sub-folders to your Matlab path.  Th
 ## Run Remote Data Toolbox Included Demos
 There are 4 example scripts you can read and run.  These live in the `RemoteDataToolbox/examples` folder.
 
-`brainard-archiva/rdtExamplePublishData.m` shows how you can create some data locally (in this case an RGB image), upload it to our [demo repository](http://52.32.77.154/#browse~demo-repository), and view the data in your web browser.
+`brainard-archiva/rdtExamplePublishData.m` shows how you can create some data locally (in this case an RGB image), upload it to our <a href="http://52.32.77.154/#browse~demo-repository">demo repository</a>, and view the data in your web browser.
 
 `brainard-archiva/rdtExampleReadData.m` follows the previous.  It shows how you can download data from our demo repository -- in this case the image you just created.
 
