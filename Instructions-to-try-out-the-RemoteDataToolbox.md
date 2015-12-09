@@ -52,9 +52,9 @@ Then add the `isetbio` and `UnitTestToolbox` folders and sub-folders to your Mat
 ## Run isetbio Full Validation via Remote Data Toolbox
 We now have isetbio "full" and "fast" validation data hosted in our own <a href="http://52.32.77.154/#browse~isetbio/validation">isetbio repository</a>.
 
-We also have the option of configuring the Unit Test Toolbox to fetch data from this repository on demand, instead looking in a local folder managed by Dropbox.  This configuration appears in the [ieSetUnitTestPreferencesTemplate](https://github.com/isetbio/isetbio/blob/rdtValidation/validation/ieSetUnitTestPreferencesTemplate.m) script.
+So now we can configure the Unit Test Toolbox to fetch data from the repository on demand, instead looking in a local folder managed by Dropbox.  The necessary configuration appears in the [ieSetUnitTestPreferencesTemplate](https://github.com/isetbio/isetbio/blob/rdtValidation/validation/ieSetUnitTestPreferencesTemplate.m) script.
 
-Here is a configuration excerpt:
+Here are configuration highlights:
 ```
 'alternateFastDataDir',  '',  ...
 'alternateFullDataDir',  '', ...
