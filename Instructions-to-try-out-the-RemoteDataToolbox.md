@@ -33,7 +33,7 @@ This example shows how you can use the Remote Data Toolbox to list and query art
 This example shows that Remote Data Toolbox can access other data repositories, not just our own server.  In this case it accesses a repository called "Maven Central" which stores lots of open-source Java stuff.
 
 ## Get isetbio and Unit Test Toolbox
-There are versions of [isetbio](https://github.com/isetbio/isetbio/tree/rdtValidation) and the [Unit Tests Toolbox](https://github.com/isetbio/UnitTestToolbox/tree/rdtValidation) modified slightly to work with the Remote Data Toolbox.  These live in branches called `rdtValidation`.
+We have versions of [isetbio](https://github.com/isetbio/isetbio/tree/rdtValidation) and the [Unit Tests Toolbox](https://github.com/isetbio/UnitTestToolbox/tree/rdtValidation) modified slightly to work with the Remote Data Toolbox.  These live in branches called `rdtValidation`.
 
 You should clone (or pull) these repositories and check out the `rdtValidation` branch in each repository. 
 
