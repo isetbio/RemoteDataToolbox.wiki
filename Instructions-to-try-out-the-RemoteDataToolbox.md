@@ -84,6 +84,4 @@ Ground truth url : http:/52.32.77.154/repository/isetbio/validation/fast/wavefro
 -----------------------------------------------------------------------------------------------------
 Ground truth url : http:/52.32.77.154/repository/isetbio/validation/full/wavefront/wvfSpatialSampling
 ```
-You can visit these urls in your browser:
- * [.../fast/wavefront/wvfSpatialSampling](http:/52.32.77.154/repository/isetbio/validation/fast/wavefront/wvfSpatialSampling)
- * [.../full/wavefront/wvfSpatialSampling](http:/52.32.77.154/repository/isetbio/validation/full/wavefront/wvfSpatialSampling)
+You can visit these urls in your browser to see where the data live: [fast](http:/52.32.77.154/repository/isetbio/validation/fast/wavefront/wvfSpatialSampling), [full](http:/52.32.77.154/repository/isetbio/validation/full/wavefront/wvfSpatialSampling).
