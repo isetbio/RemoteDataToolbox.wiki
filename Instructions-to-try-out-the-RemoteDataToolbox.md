@@ -20,16 +20,16 @@ Then add the `RemoteDataToolbox` folder and sub-folders to your Matlab path.  Th
 ## Run Remote Data Toolbox Included Demos
 There are 4 example scripts you can read and run.
 
-### `examples/brainard-archiva/rdtExamplePublishData.m`
+##### `examples/brainard-archiva/rdtExamplePublishData.m`
 This example shows how you can create an image locally, upload it to our [demo repository](http://52.32.77.154/#browse~demo-repository), and view the data in your web browser.
 
-### `examples/brainard-archiva/rdtExampleReadData.m`
+##### `examples/brainard-archiva/rdtExampleReadData.m`
 This example follows the previous.  It shows how you can download data from our demo repository -- in this case the image you just created.
 
-### `examples/brainard-archiva/rdtExampleQueryRepository.m`
+##### `examples/brainard-archiva/rdtExampleQueryRepository.m`
 This example shows how you can use the Remote Data Toolbox to list and query artifacts that live in our demo repository.
 
-### `RemoteDataToolbox/examples/maven-central/rdtExampleMavenCentral.m`
+##### `RemoteDataToolbox/examples/maven-central/rdtExampleMavenCentral.m`
 This example shows that Remote Data Toolbox can access other data repositories, not just our own server.  In this case it accesses a repository called "Maven Central" which stores lots of open-source Java stuff.
 
 ## Get isetbio and Unit Test Toolbox
@@ -87,6 +87,6 @@ You should also see various urls in the test output which point at our remote re
 Ground truth url : http:/52.32.77.154/repository/isetbio/validation/fast/wavefront/wvfSpatialSampling
 Ground truth url : http:/52.32.77.154/repository/isetbio/validation/full/wavefront/wvfSpatialSampling
 ```
-You can visit these in your browser:
- * http:/52.32.77.154/repository/isetbio/validation/fast/wavefront/wvfSpatialSampling
- * http:/52.32.77.154/repository/isetbio/validation/full/wavefront/wvfSpatialSampling
+You can visit these urls in your browser:
+ * [.../fast/wavefront/wvfSpatialSampling](http:/52.32.77.154/repository/isetbio/validation/fast/wavefront/wvfSpatialSampling)
+ * [.../full/wavefront/wvfSpatialSampling](http:/52.32.77.154/repository/isetbio/validation/full/wavefront/wvfSpatialSampling)
