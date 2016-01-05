@@ -1,4 +1,4 @@
-Here are some instructions you can use to obtain the Remote Data Toolbox and try it out.  There are some extra steps because the latest code lives in Git working branches, not the master branches.
+Here are some instructions you can use to obtain the Remote Data Toolbox and try it out.
 
 You can:
  - Get the Remote Data Toolbox and run the included demos.
@@ -7,15 +7,12 @@ You can:
 It's also possible to publish data from the Unit Test Toolbox, via the Remote Data Toolbox.  We can add those instructions later, once we iron out any wrinkles encountered so far.
 
 ## Get Remote Data Toolbox
-The latest version of the Remote Data Toolbox lives in a branch called [bshApi2](https://github.com/isetbio/RemoteDataToolbox/tree/bshApi2).  You should clone (or pull) the Remote Data Toolbox with Git, then check out the `bshApi2` branch:
-
+Clone (or pull) the latest code for the Remote Data Toolbox with Git:
 ```
 git clone https://github.com/isetbio/RemoteDataToolbox.git
-cd RemoteDataToolbox
-git checkout bshApi2
 ```
 
-Then add the `RemoteDataToolbox` folder and sub-folders to your Matlab path.  This branch makes a lot of changes to the toolbox, so you should do this even if you already have Remote Data Toolbox.
+Then add the `RemoteDataToolbox` folder and sub-folders to your Matlab path.  In fall/winter 2015/2016 we made a lot of changes to the RemoteDataToolbox, so you should be sure to update your path even if you already have RemoteDataToolbox.
 
 ## Run Remote Data Toolbox Included Demos
 There are 4 example scripts you can read and run.  These live in the `RemoteDataToolbox/examples` folder.
@@ -29,22 +26,16 @@ There are 4 example scripts you can read and run.  These live in the `RemoteData
 `maven-central/rdtExampleMavenCentral.m` shows that Remote Data Toolbox can access other data repositories, not just our own server.  In this case it accesses a repository called "Maven Central" which stores lots of open-source Java stuff.
 
 ## Get isetbio and Unit Test Toolbox
-We have versions of [isetbio](https://github.com/isetbio/isetbio/tree/rdtValidation) and the [Unit Tests Toolbox](https://github.com/isetbio/UnitTestToolbox/tree/rdtValidation) modified slightly to work with the Remote Data Toolbox.  These live in branches called `rdtValidation`.
-
-You should clone (or pull) these repositories and check out the `rdtValidation` branch in each repository. 
+We recently modified [isetbio](https://github.com/isetbio/isetbio) and the [Unit Tests Toolbox](https://github.com/isetbio/UnitTestToolbox) to work with the Remote Data Toolbox.  You should clone (or Pull) these repositories to get the lastest code.
 
 For isetbio:
 ```
 git clone https://github.com/isetbio/isetbio.git
-cd isetbio
-git checkout rdtValidation
 ```
 
 For Unit Test Toolbox:
 ```
 git clone https://github.com/isetbio/UnitTestToolbox.git
-cd UnitTestToolbox
-git checkout rdtValidation
 ```
 
 Then add the `isetbio` and `UnitTestToolbox` folders and sub-folders to your Matlab path if you haven't already.
@@ -53,7 +44,7 @@ Then add the `isetbio` and `UnitTestToolbox` folders and sub-folders to your Mat
 We now have isetbio "full" and "fast" validation data hosted in our own <a href="http://52.32.77.154/#browse~isetbio/validation">isetbio repository</a>.
 
 #### Configuration Overview
-So now we can configure the Unit Test Toolbox to fetch data from the repository on demand, instead looking in a local folder managed by Dropbox.  The necessary configuration appears in the [ieSetUnitTestPreferencesTemplate](https://github.com/isetbio/isetbio/blob/rdtValidation/validation/ieSetUnitTestPreferencesTemplate.m) script.
+So now we can configure the Unit Test Toolbox to fetch data from the repository on demand, instead looking in a local folder managed by Dropbox.  The necessary configuration appears in the [ieSetUnitTestPreferencesTemplate](https://github.com/isetbio/isetbio/blob/master/ieSetPreferencesTemplate.m) script.
 
 Here are configuration highlights:
 ```
@@ -63,7 +54,7 @@ Here are configuration highlights:
 'remoteDataToolboxConfig', 'isetbio', ...
 ```
 
-`useRemoteDataToolbox` tells Unit Test Toolbox to fetch data from our remote repository instead of looking in a local folder.  `remoteDataToolboxConfig` tells the Remote Data Toolbox the name of a [JSON file](https://github.com/isetbio/isetbio/blob/rdtValidation/validation/rdt-config-isetbio.json) with details about our repository.
+`useRemoteDataToolbox` tells Unit Test Toolbox to fetch data from our remote repository instead of looking in a local folder.  `remoteDataToolboxConfig` tells the Remote Data Toolbox the name of a [JSON file](https://github.com/isetbio/isetbio/blob/master/rdt-config-isetbio.json) with details about our repository.
 
 When using the Remote Data Toolbox, we can omit `alternateFastDataDir` and `alternateFullDataDir` because we are not using a local data folder.
 
