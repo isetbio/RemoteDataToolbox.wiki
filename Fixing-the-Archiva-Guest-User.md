@@ -43,7 +43,7 @@ This gave me the following JSON.  I [pretty-printed](http://jsonprettyprint.com/
 ```
 
 #### Make the `guest` Deletable
-By default, it's impossible to delete the `guest`.  But we can change that.  I updated `guest.json` to make it so:
+By default, it's impossible to delete the `guest` because it's `permanent`.  But we can change that.  I updated `guest.json` to make it so:
 ```
 {
   "username": "guest",
@@ -53,7 +53,7 @@ By default, it's impossible to delete the `guest`.  But we can change that.  I u
   "locked": false,
   "password": null,
   "passwordChangeRequired": false,
-  "permanent": true,
+  "permanent": false,
   "confirmPassword": null,
   "timestampAccountCreation": "Fri, 19 Feb 2016 17:29:12 +0000 - 18 minutes ago",
   "timestampLastLogin": null,
