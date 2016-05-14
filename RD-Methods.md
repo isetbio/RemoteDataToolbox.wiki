@@ -1,10 +1,12 @@
 The RdtClient object implements methods for changing into remote directories, listing the artifacts in those directories, downloading from the artifacts.  We describe the methods here.
 
-#### Change remote path
+* Change remote path
+    rd.crp('Remote path')
 
-#### Print remote path
+* Print remote path 
+    rd.pwrp('Remote path')
 
-#### List remote paths
+* List remote paths
 
 #### List artifacts
 
