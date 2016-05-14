@@ -1,18 +1,18 @@
 The RdtClient object implements methods for changing into remote directories, listing the artifacts in those directories, downloading from the artifacts.  We describe the methods here.
 
-### Change remote path
+#### Change remote path
 
-### Print remote path
+#### Print remote path
 
-### List remote paths
+#### List remote paths
 
-### List artifacts
+#### List artifacts
 
-### Read artifacts
+#### Read artifacts
 
-### Publish artifacts
+#### Publish artifacts
 
-### Open Browser
+#### Open Browser
 
 ### Print
 
