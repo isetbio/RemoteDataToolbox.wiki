@@ -1,5 +1,13 @@
 ISETBIO old notes
 
+Here are some instructions you can use to obtain the Remote Data Toolbox and try it out.
+
+You can:
+ - Get the Remote Data Toolbox and run the included demos.
+ - Get isetbio and the Unit Test Toolbox and run full validations with data access via Remote Data Toolbox (no Dropbox).
+
+It's also possible to publish data from the Unit Test Toolbox, via the Remote Data Toolbox.  We can add those instructions later, once we iron out any wrinkles encountered so far.
+
 ## Get isetbio and Unit Test Toolbox
 We recently modified [isetbio](https://github.com/isetbio/isetbio) and the [Unit Tests Toolbox](https://github.com/isetbio/UnitTestToolbox) to work with the Remote Data Toolbox.  You should clone (or Pull) these repositories to get the lastest code.
 
