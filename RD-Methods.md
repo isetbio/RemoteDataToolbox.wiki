@@ -9,9 +9,16 @@ rd.crp('Remote path')
 * Print remote path
 
 ``
-rd.pwrp('Remote path')
+rd.pwrp
 ``
 * List remote paths
+
+``
+p = rd.listRemotePaths;
+>> p{1}
+ans =
+  resources/data/cones
+``
 
 #### List artifacts
 
