@@ -11,7 +11,7 @@ The RdtClient object implements methods for changing into remote directories, li
 * List remote paths
 
     p = rd.listRemotePaths;
-    p{1}
+    p\{1\}
     ans =
       resources/data/cones
 
