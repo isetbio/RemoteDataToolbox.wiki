@@ -6,8 +6,8 @@ The RdtClient object implements methods for changing into remote directories, li
 
 * Print remote path
 
-    rd.pwrp
-    ans =
+    rd.pwrp <br>
+    ans = <br>
       resources/scenes
 
 * List remote paths
