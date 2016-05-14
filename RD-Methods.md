@@ -27,5 +27,5 @@ The RdtClient object implements methods for changing into remote directories, li
 
 **Print**
 
-#### Credentials
+**Credentials**
 
