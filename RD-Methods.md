@@ -4,9 +4,9 @@ The RdtClient object implements methods for changing into remote directories, li
     rd.crp('Remote path')
 
 * Print remote path
-''''
+``
 rd.pwrp('Remote path')
-''''
+``
 * List remote paths
 
 #### List artifacts
