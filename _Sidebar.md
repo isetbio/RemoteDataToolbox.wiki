@@ -10,7 +10,7 @@
 * [Browsing](https://github.com/isetbio/RemoteDataToolbox/wiki/Browsing)
 
 ### AWS
-[Archiva Server on AWS](https://github.com/isetbio/RemoteDataToolbox/wiki/Archiva-Deployment-on-AWS)
+* [Archiva Server on AWS](https://github.com/isetbio/RemoteDataToolbox/wiki/Archiva-Deployment-on-AWS)
 
 ### Notes (old)
-[Guest bug](https://github.com/isetbio/RemoteDataToolbox/wiki/Fixing-the-Archiva-Guest-User)
+* [Guest bug](https://github.com/isetbio/RemoteDataToolbox/wiki/Fixing-the-Archiva-Guest-User)
