@@ -2,11 +2,13 @@ The RdtClient object implements methods for changing into remote directories, li
 
 * Change remote path
 
-    rd.crp('Remote path')
+    rd.crp('/resources/scenes')
 
 * Print remote path
 
     rd.pwrp
+    ans =
+      resources/scenes
 
 * List remote paths
 
