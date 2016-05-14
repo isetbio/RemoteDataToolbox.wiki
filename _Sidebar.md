@@ -1,4 +1,6 @@
-* [Introduction](https://github.com/isetbio/RemoteDataToolbox/wiki)
+###Introduction
 
-About the AWS Deployment
+* [Home](https://github.com/isetbio/RemoteDataToolbox/wiki)
+
+###About the AWS Deployment
 [Archiva Server on AWS](https://github.com/isetbio/RemoteDataToolbox/wiki/Archiva-Deployment-on-AWS)
