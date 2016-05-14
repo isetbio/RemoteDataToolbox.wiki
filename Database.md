@@ -16,4 +16,4 @@ The Archiva database is organized into several key concepts.  It is useful to un
 
 ### Archiva files
 
-The Archiva database creates files that check the validity of the stored data.  When using a web-browser to see the repository, these files may be visible to you. In fact, there are several ways to browse the repository, and these are described on the  page.
+The Archiva database creates files that check the validity of the stored data.  When using a web-browser to see the repository, these files may be visible to you. In fact, there are several ways to browse the repository, and these are described on the [Browse](https://github.com/isetbio/RemoteDataToolbox/wiki/Browsing) page.
