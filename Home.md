@@ -9,6 +9,6 @@ The Simons Global Brain Collaboration is supporting to create a software resourc
 ## Repositories on the Maven site
 
 * [Imageval scene datasets (hyper- and multi-spectral)](http://www.imageval.com/scene-database/)
-* [ISETBIO data](http://52.32.77.154/#browse~isetbio)
-* [Stanford Center for Image Systems Engineering data](http://52.32.77.154/#browse~scien)
-* [Vistalab MRI data for software validation](http://52.32.77.154/#browse~vistasoft)
+* [ISETBIO data](http://52.32.77.154/#browse~isetbio)   http://52.32.77.154/#browse~isetbio
+* [Stanford Center for Image Systems Engineering data](http://52.32.77.154/#browse~scien)  http://52.32.77.154/#browse~scien
+* [Vistalab MRI data for software validation](http://52.32.77.154/#browse~vistasoft) http://52.32.77.154/#browse~vistasoft
