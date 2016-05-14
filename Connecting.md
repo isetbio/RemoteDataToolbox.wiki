@@ -14,3 +14,5 @@ The rd object contains basic information
       username:           guest
       password:           ****
       verbosity:          0
+
+The RdtClient class implements a set of methods for interacting with the database, that are described in Methods.
