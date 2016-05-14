@@ -4,7 +4,9 @@ The site currently contains several data sets that may be useful to vision scien
 
 ### Motivation
 
-The Simons Global Brain Collaboration is supporting to create a software resource that captures our current understanding of the physiological optics, phototransduction and retinal processing that shape the visual signals transmitted from the eye to the brain. We envision this resource being accompanied by a repository of validation data, and being used to generate testable hypotheses about visual physiology and behavior. We hope the project will extend to portions of the visual system beyond the eye, and will be used in diverse disciplines including science, engineering, medicine, and education. Ideally, it will evolve into a centralized platform for understanding, sharing, and applying of our knowledge of the early visual pathways.
+The Simons Global Brain Collaboration is supporting us to create a software resource that implements computations of our current understanding of the physiological optics, phototransduction and retinal processing that shape the visual signals transmitted from the eye to the brain. The software will be accompanied by a repository of validation data and interesting data sets that can be used to generate testable hypotheses about visual physiology and behavior. 
+
+We hope the project will extend to portions of the visual system beyond the eye, and will be used in diverse disciplines including science, engineering, medicine, and education. Ideally, it will evolve into a centralized platform for understanding, sharing, and applying of our knowledge of the early visual pathways.
 
 ### Repositories on the Maven site
 
