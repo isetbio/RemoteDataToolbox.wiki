@@ -10,7 +10,7 @@ The RdtClient object implements methods for changing into remote directories, li
     ans = <br>
       resources/scenes
 
-* List remote paths
+* List remote paths (seems to list them all, wherever the current path is)
 
     p = rd.listRemotePaths; <br>
     p\{1\} <br>
