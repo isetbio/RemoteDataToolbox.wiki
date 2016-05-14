@@ -1,6 +1,8 @@
-### RDT 
+### Basics
 * [Introduction](https://github.com/isetbio/RemoteDataToolbox/wiki)
-* [Instructions](https://github.com/isetbio/RemoteDataToolbox/wiki/Instructions-to-try-out-the-RemoteDataToolbox)
+* [Installation](https://github.com/isetbio/RemoteDataToolbox/wiki/Installation)
+
+### Using RDT 
 * [Database](https://github.com/isetbio/RemoteDataToolbox/wiki/Database)
 * [Browsing](https://github.com/isetbio/RemoteDataToolbox/wiki/Browsing)
 
