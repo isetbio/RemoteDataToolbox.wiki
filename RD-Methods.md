@@ -10,9 +10,9 @@ The RdtClient object implements methods for changing into remote directories, li
 
 * List remote paths
 
-    p = rd.listRemotePaths;
-    p\{1\}
-    ans =
+    p = rd.listRemotePaths; <br>
+    p\{1\} <br>
+    ans = <br>
       resources/data/cones
 
 #### List artifacts
