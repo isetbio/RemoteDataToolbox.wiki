@@ -1,9 +1,12 @@
 ### Basics
 * [Introduction](https://github.com/isetbio/RemoteDataToolbox/wiki)
 * [Installation](https://github.com/isetbio/RemoteDataToolbox/wiki/Installation)
+* [Database](https://github.com/isetbio/RemoteDataToolbox/wiki/Database)
 
 ### Using RDT 
-* [Database](https://github.com/isetbio/RemoteDataToolbox/wiki/Database)
+* [Connecting](https://github.com/isetbio/RemoteDataToolbox/wiki/Connecting)
+* [Listing](https://github.com/isetbio/RemoteDataToolbox/wiki/Listing)
+* [Downloading](https://github.com/isetbio/RemoteDataToolbox/wiki/Downloading)
 * [Browsing](https://github.com/isetbio/RemoteDataToolbox/wiki/Browsing)
 
 ### AWS
