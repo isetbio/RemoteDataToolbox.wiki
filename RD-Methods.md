@@ -2,23 +2,18 @@ The RdtClient object implements methods for changing into remote directories, li
 
 * Change remote path
 
-``
-rd.crp('Remote path')
-``
+    rd.crp('Remote path')
 
 * Print remote path
 
-``
-rd.pwrp
-``
+    rd.pwrp
+
 * List remote paths
 
-``
-p = rd.listRemotePaths;
->> p{1}
-ans =
-  resources/data/cones
-``
+    p = rd.listRemotePaths;
+    >> p{1}
+    ans =
+      resources/data/cones
 
 #### List artifacts
 
