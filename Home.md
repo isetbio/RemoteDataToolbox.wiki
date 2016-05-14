@@ -11,7 +11,7 @@ The Simons Global Brain Collaboration is supporting to create a software resourc
 These scene spectral radiance data have been edited for use by Joyce Farrell and Brian Wandell
 * [Imageval scene datasets (hyper- and multi-spectral)](http://www.imageval.com/scene-database/)
 
-There are very good data here,but we do not yet have a good front page describing them.  Coming.
+There are very good data here, but we do not yet have a good front page describing them.  Coming.
 * [ISETBIO data](http://52.32.77.154/repository/isetbio/)
 * [Stanford Center for Image Systems Engineering data](http://52.32.77.154/repository/scien/)  
 * [Vistalab MRI data for software validation](http://52.32.77.154/repository/vistasoft) 
