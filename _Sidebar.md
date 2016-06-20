@@ -5,7 +5,7 @@
 
 ### Using RDT 
 * [Connecting](https://github.com/isetbio/RemoteDataToolbox/wiki/Connecting)
-* [ISETBIO downloads](https://github.com/isetbio/RemoteDataToolbox/wiki/Downloading)
+* [ISETBIO downloads](https://github.com/isetbio/RemoteDataToolbox/wiki/ISETBIO-downloads)
 * [RD Methods](https://github.com/isetbio/RemoteDataToolbox/wiki/RD-Methods)
 * [Listing](https://github.com/isetbio/RemoteDataToolbox/wiki/Listing)
 * [Browsing](https://github.com/isetbio/RemoteDataToolbox/wiki/Browsing)
