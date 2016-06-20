@@ -18,3 +18,12 @@ scene = sceneFromBasis(sData);
 ieAddObject(scene); sceneWindow;
 
 ```
+
+If you know the artifactId you want, you can download it specifically
+
+```
+% We know the artifactId, so no listing and selecting
+sData = rd.readArtifact('FreshFruit_Cx','type','mat');
+scene = sceneFromBasis(sData);
+ieAddObject(scene); sceneWindow;
+```
