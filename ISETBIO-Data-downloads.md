@@ -13,4 +13,8 @@ a = rd.listArtifacts('type','mat');
 %% Read the first artifact
 sData = rd.readArtifact(a(1));
 scene = sceneFromBasis(sData);
+
+% Visualize the scene
+ieAddObject(scene); sceneWindow;
+
 ```
