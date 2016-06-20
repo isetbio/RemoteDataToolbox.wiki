@@ -8,10 +8,11 @@ Note the initial slash.
 Describe the directory notion
 
 **Print remote path**
-
-    rd.pwrp <br>
-    ans = <br>
+```
+    rd.pwrp 
+    ans =
       resources/scenes
+```
 
 **List remote paths** (seems to list them all, wherever the current path is)
 
