@@ -23,10 +23,17 @@ Describe the directory notion
 
 **List artifacts**
 
-rd.listArtifacts(parameter,value, ...)
+The RemoteDataToolbox refers to files as 'artifacts' for reasons that pertain to the underlying software. Files with the same base file name are typically stored as part of the same database object. Thus, there might be a Matlab file (scene1.mat) and a jpg file in the same artifact that is an image of the scene (scene1.jpg).  Furthermore, there might be several versions of scene1 ('version' is a string).
+
+We request a list of the artifacts in the current remote path using `rd.listArtifacts(parameter,value, ...)`.
+
+```
+rd.crp('/resources/scenes/hyperspectral/stanford_database/fruit')
+a = rd.listArtifacts('printID',true);
+```
 
 Parameter/Value pairs
-'artifactId',string
+'artifactId',string - This is the base name of the file, and it will return all file types.
 
 'remotePath',string - if empty, the routine iterates over all remote paths and returns a cell array
 'type', string
