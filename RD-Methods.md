@@ -28,8 +28,25 @@ The RemoteDataToolbox refers to files as 'artifacts' for reasons that pertain to
 We request a list of the artifacts in the current remote path using `rd.listArtifacts(parameter,value, ...)`.
 
 ```
-rd.crp('/resources/scenes/hyperspectral/stanford_database/fruit')
+rd.crp('/resources/scenes/hyperspectral/stanford_database/fruit');
 a = rd.listArtifacts('printID',true);
+   Artifact ID		  Name
+	#1:		FreshFruit_Cx
+	#2:		FreshFruit_Cx
+	#3:		FruitMCC_Cx
+	#4:		FruitMCC_Cx
+	#5:		FruitScene1FruitVNIR_Cx
+	#6:		FruitScene1FruitVNIR_Cx
+	#7:		FruitScene1MCCVNIR_Cx
+	#8:		FruitScene1MCCVNIR_Cx
+	#9:		FruitScene1VNIR_Cx
+	#10:		FruitScene1VNIR_Cx
+	#11:		FruitScene2ChartsVNIR_Cx
+	#12:		FruitScene2ChartsVNIR_Cx
+	#13:		FruitScene2FruitVNIR_Cx
+	#14:		FruitScene2FruitVNIR_Cx
+	#15:		RottenFruit_Cx
+	#16:		RottenFruit_Cx
 ```
 
 Parameter/Value pairs
