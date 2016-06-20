@@ -54,15 +54,14 @@ Notice that there are 8 artifacts returned and the same names are repeated.  Thi
 	#4:		StanfordTowerPFilter
 ```
 
-Parameter/Value pairs
-'artifactId',string - This is the base name of the file, and it will return all file types.
-
-'remotePath',string - if empty, the routine iterates over all remote paths and returns a cell array
-'type', string
-'sortField', logical,
-'printID', logical
-'version'
-'pageSize'
+### Parameter/Value pairs
+* 'artifactId',string - This is the base name of the file, and it will return all file types.
+* 'remotePath',string - if empty, the routine iterates over all remote paths and returns a cell array
+* 'type', string
+* 'sortField', logical,
+* 'printID', logical
+* 'version'
+* 'pageSize'
  
 **Read artifacts**
 
