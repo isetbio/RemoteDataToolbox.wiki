@@ -7,7 +7,7 @@ Add the `RemoteDataToolbox` folder and sub-folders to your Matlab path.
 
 ### Test the installation
 
-TO UPDATE
+ISETBIO:  If you are an ISETBIO user, try running the the code in the Downloading (ISETBIO) 
 
 There are 4 example scripts in the `RemoteDataToolbox/examples` folder.
 
