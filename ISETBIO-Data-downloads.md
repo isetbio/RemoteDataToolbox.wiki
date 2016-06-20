@@ -1,0 +1,16 @@
+In which our heros insert code examples for reading and displaying ISETBIO data from the Maven repository.
+
+```
+% Create the client
+rd = RdtClient('isetbio');
+
+% Change to the remote path
+rd.crp('/resources/scenes/hyperspectral/');
+
+% List all the artifacts
+a = rd.listArtifacts('type','mat');
+
+%% Read the first artifact
+sData = rd.readArtifact(a(1));
+scene = sceneFromBasis(sData);
+```
