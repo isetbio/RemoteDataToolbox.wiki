@@ -16,3 +16,5 @@ The rd object contains basic information
       verbosity:          0
 
 The RdtClient class implements a set of methods for interacting with the database, that are described in Methods.
+
+You might try running `rd.openBrowser` to check that the URLs in the object are correct.  To check downloading, continue on to the Downloading (ISETBIO) page.
