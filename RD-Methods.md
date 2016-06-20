@@ -17,7 +17,7 @@ Describe the directory notion
 **List remote paths** (seems to list them all, wherever the current path is)
 
     p = rd.listRemotePaths;
-    p\{1\}
+    p{1}
     ans = 
       resources/data/cones
 
