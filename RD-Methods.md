@@ -14,14 +14,16 @@ Describe the directory notion
       resources/scenes
 ```
 
-**List remote paths** (seems to list them all, wherever the current path is)
+###List remote paths 
+
+(seems to list them all, wherever the current path is)
 
     p = rd.listRemotePaths;
     p{1}
     ans = 
       resources/data/cones
 
-**List artifacts**
+###List artifacts
 
 The RemoteDataToolbox refers to files as 'artifacts' for reasons that pertain to the underlying software. Files with the same base file name are typically stored as part of the same database object. Thus, there might be a Matlab file (scene1.mat) and a jpg file in the same artifact that is an image of the scene (scene1.jpg).  Furthermore, there might be several versions of scene1 ('version' is a string).
 
@@ -54,7 +56,7 @@ Notice that there are 8 artifacts returned and the same names are repeated.  Thi
 	#4:		StanfordTowerPFilter
 ```
 
-### Parameter/Value pairs
+#### Parameter/Value pairs
 * 'artifactId',string - This is the base name of the file, and it will return all file types.
 * 'remotePath',string - if empty, the routine iterates over all remote paths and returns a cell array
 * 'type', string
@@ -63,17 +65,17 @@ Notice that there are 8 artifacts returned and the same names are repeated.  Thi
 * 'version'
 * 'pageSize'
  
-**Read artifacts**
+###Read artifacts
 
-**Publish artifacts**
+###Publish artifacts
 
 **Open Browser**
 
 'whichURLorArtifact' - brings you to the artifact you request
 'fancy' - Use the fancy browser facility on the site.  But we just take you to the site root, not a specific artifact
 
-**credentialsDialog**
+###credentialsDialog
 
-**disp**
+###disp
 Print object parameters to the command window
 
