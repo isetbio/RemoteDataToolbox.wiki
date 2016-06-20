@@ -5,7 +5,7 @@ In which our heros insert code examples for reading and displaying ISETBIO data 
 rd = RdtClient('isetbio');
 
 % Change to the remote path
-rd.crp('/resources/scenes/hyperspectral/');
+rd.crp('/resources/scenes/hyperspectral/stanford_database');
 
 % List all the artifacts
 a = rd.listArtifacts('type','mat');
