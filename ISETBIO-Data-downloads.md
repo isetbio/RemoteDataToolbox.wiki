@@ -19,7 +19,7 @@ ieAddObject(scene); sceneWindow;
 
 ```
 
-If you know the artifactId you want, you can download it specifically
+If you know the artifactId you want, you can download it specifically, but you must still be in the proper remote path.  If you are not in the remote path, the software will throw an error.
 
 ```
 % We know the artifactId, so no listing and selecting
