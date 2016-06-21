@@ -36,7 +36,7 @@ scene = sceneFromBasis(sData);
 ieAddObject(scene); sceneWindow;
 ```
 
-Sometimes, you want a remote file written locally.  In that case, you can specify the destination of the remote file.
+Sometimes, you want to copy a remote file. In that case, you can specify the destination folder of the remote file.  It will be written with the artifactId and file type.
 
 ```
 rd.crp('/resources/scenes/hyperspectral/stanford_database/fruit');
