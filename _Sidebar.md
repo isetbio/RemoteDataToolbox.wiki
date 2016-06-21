@@ -9,7 +9,7 @@
 * [List artifacts](https://github.com/isetbio/RemoteDataToolbox/wiki/Listing)
 * [List all remote paths](https://github.com/isetbio/RemoteDataToolbox/wiki/Listing)
 * [Web browsing](https://github.com/isetbio/RemoteDataToolbox/wiki/Browsing)
-* [Methods overview](https://github.com/isetbio/RemoteDataToolbox/wiki/RD-Methods)
+* [Methods Overview](https://github.com/isetbio/RemoteDataToolbox/wiki/RD-Methods)
 
 ### AWS
 * [Archiva Server on AWS](https://github.com/isetbio/RemoteDataToolbox/wiki/Archiva-Deployment-on-AWS)
