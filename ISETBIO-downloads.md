@@ -23,7 +23,7 @@ ieAddObject(scene); sceneWindow;
 ```
 rd.crp('/resources/scenes/hyperspectral/stanford_database/fruit');
 rgb = rd.readArtifact('FreshFruit_Cx','type','jpg');
-imshow(rgb);
+vcNewGraphWin; imshow(rgb);
 ```
 
 ### Copy a remote file to a destination folder.  
