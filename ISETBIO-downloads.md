@@ -1,4 +1,4 @@
-This code block shows how to download an ISETBIO scene.
+### Download an ISETBIO scene.
 ```
 % Create the client
 rd = RdtClient('isetbio');
@@ -18,7 +18,7 @@ ieAddObject(scene); sceneWindow;
 
 ```
 
-If you would like to download a jpg image, you can do this
+### Download a jpg image
 
 ```
 rd.crp('/resources/scenes/hyperspectral/stanford_database/fruit');
@@ -36,7 +36,7 @@ scene = sceneFromBasis(sData);
 ieAddObject(scene); sceneWindow;
 ```
 
-Sometimes, you want to copy a remote file. In that case, you can specify the destination folder of the remote file.  It will be written with the artifactId and file type.
+### Copy a remote file to a specific destination folder.  The file name is the artifactId and file type.
 
 ```
 rd.crp('/resources/scenes/hyperspectral/stanford_database/fruit');
