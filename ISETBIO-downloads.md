@@ -36,7 +36,9 @@ scene = sceneFromBasis(sData);
 ieAddObject(scene); sceneWindow;
 ```
 
-### Copy a remote file to a specific destination folder.  The file name is the artifactId and file type.
+### Copy a remote file to a specific destination folder.  
+
+The file name is the artifactId and file type.
 
 ```
 rd.crp('/resources/scenes/hyperspectral/stanford_database/fruit');
