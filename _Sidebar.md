@@ -6,10 +6,10 @@
 ### Using RDT 
 * [Connecting](https://github.com/isetbio/RemoteDataToolbox/wiki/Connecting)
 * [Downloading (ISETBIO)](https://github.com/isetbio/RemoteDataToolbox/wiki/ISETBIO-downloads)
-* [Methods overview](https://github.com/isetbio/RemoteDataToolbox/wiki/RD-Methods)
-* [Listing artifacts](https://github.com/isetbio/RemoteDataToolbox/wiki/Listing)
-* [Listing remote paths](https://github.com/isetbio/RemoteDataToolbox/wiki/Listing)
+* [List artifacts](https://github.com/isetbio/RemoteDataToolbox/wiki/Listing)
+* [List all remote paths](https://github.com/isetbio/RemoteDataToolbox/wiki/Listing)
 * [Web browsing](https://github.com/isetbio/RemoteDataToolbox/wiki/Browsing)
+* [Methods overview](https://github.com/isetbio/RemoteDataToolbox/wiki/RD-Methods)
 
 ### AWS
 * [Archiva Server on AWS](https://github.com/isetbio/RemoteDataToolbox/wiki/Archiva-Deployment-on-AWS)
