@@ -6,7 +6,7 @@ rd.crp('/resources/scenes/hyperspectral/stanford_database')
 a = rd.listArtifacts;
 fprintf('A total of %d artifacts were found\n',length(a));
 ```
-
+```
 % List artifacts under a remote path.
             %   artifacts = obj.listArtifacts() % remotePath = pwrp()
             %   artifacts = obj.listArtifacts('remotePath', remotePath)
@@ -18,3 +18,4 @@ fprintf('A total of %d artifacts were found\n',length(a));
             % Example
             %   a = obj.listArtifacts('printID',true,'type','mat');
             %
+```
