@@ -8,7 +8,9 @@ The standard browser will open (by default) to the current remote path.
     rd.crp('/resources/scenes/hyperspectral');
     rd.openBrowser;
 
-There is a fancy browser interface that lets you interact with the Artifacts and their properties.  Harder to understand at first, but gives you more ability to edit (if you are credentialed).
+There is a fancy browser interface that lets you interact with the Artifacts and their properties. The fancy browser always opens to the root of the remote paths.
+
+This browser is harder to understand at first, but gives you more ability to edit (if you are credentialed).
 
     rd.openBrowser('fancy',true);
 
