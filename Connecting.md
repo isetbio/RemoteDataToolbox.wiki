@@ -17,7 +17,11 @@ The rd object contains basic information
 
 The RdtClient class implements a set of methods for interacting with the database, that are described in Methods.
 
-As an example, you might try running `rd.openBrowser` to check that the URLs in the object are correct.  To learn about downloading data, listing remote data, and so forth, continue on to the [Downloading (ISETBIO)  page](https://github.com/isetbio/RemoteDataToolbox/wiki/ISETBIO-downloads) and the other pages in this Wiki.
+As an example, you might try running 
+
+    rd.openBrowser
+
+to check that the URLs in the object are correct.  To learn about downloading data, listing remote data, and so forth, continue on to the [Downloading (ISETBIO)  page](https://github.com/isetbio/RemoteDataToolbox/wiki/ISETBIO-downloads) and the other pages in this Wiki.
 
 ### Credentials
 
