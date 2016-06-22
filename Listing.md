@@ -1,4 +1,21 @@
-List all the artifacts in the current remote path and its subdirectories.
+There are tools to help you navigate the remote paths.
+
+### List the remote paths
+
+The listRemotePaths function lists just the paths that are inside of the current remote path.
+
+```
+rd = RdtClient('isetbio');
+rd.crp('/resources/scenes/hyperspectral/stanford_database')
+rd.listRemotePaths('print',true);
+```
+
+If you want the whole set of remote paths in the repository, not just within the subpath, you can use the 'all' parameter.
+
+    rd.listRemotePaths('print',true),'all',true);
+
+
+### List the artifacts in all the subdirectories of the current remote path
 
 ```
 rd = RdtClient('isetbio');
