@@ -16,9 +16,32 @@ If you want the whole set of remote paths in the repository, not just within the
 
 ### List the artifacts in all the subdirectories of the current remote path
 
+This returns every files as an artifact
+
 ```
 rd = RdtClient('isetbio');
 rd.crp('/resources/scenes/hyperspectral/stanford_database')
 a = rd.listArtifacts('print',true);
-fprintf('A total of %d artifacts were found\n',length(a));
+```
+
+If you just want the 'mat' files or the 'jpg' files use
+
+    a = rd.listArtifacts('print',true,'type','jpg');
+
+The artifacts all look like this:
+
+```
+>> a(79)
+
+ans = 
+
+      artifactId: 'StanfordTowerPFilter'
+     description: ''
+       localPath: ''
+            name: ''
+      remotePath: 'resources/scenes/hyperspectral/stanford_database/landscape'
+    repositoryId: 'isetbio'
+            type: 'jpg'
+             url: [1x151 char]
+         version: '1'
 ```
