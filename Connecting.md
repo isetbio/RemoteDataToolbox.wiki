@@ -1,8 +1,8 @@
-Create an remote data object using the command
+Initiate a remote data object using the command
 
     rd = RdtClient('isetbio');
 
-This provides you guest access for reading from the repository.  You need an account if you wish to upload.  Please contact us if you want to add something.
+The rd client provides you access to download data from the repository.  
 
 The rd object contains basic information
 
@@ -17,7 +17,7 @@ The rd object contains basic information
 
 The RdtClient class implements a set of methods for interacting with the database, that are described in Methods.
 
-You might try running `rd.openBrowser` to check that the URLs in the object are correct.  To check downloading, continue on to the [Downloading (ISETBIO)  page](https://github.com/isetbio/RemoteDataToolbox/wiki/ISETBIO-downloads).
+As an example, you might try running `rd.openBrowser` to check that the URLs in the object are correct.  To learn about downloading data, listing remote data, and so forth, continue on to the [Downloading (ISETBIO)  page](https://github.com/isetbio/RemoteDataToolbox/wiki/ISETBIO-downloads) and the other pages in this Wiki.
 
 ### Credentials
 
