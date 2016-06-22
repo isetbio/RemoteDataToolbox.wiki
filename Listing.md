@@ -28,7 +28,7 @@ If you just want the 'mat' files or the 'jpg' files use
 
     a = rd.listArtifacts('print',true,'type','jpg');
 
-The artifacts all look like this:
+The array of artifacts look like this:
 
 ```
 >> a(79)
@@ -45,3 +45,7 @@ ans =
              url: [1x151 char]
          version: '1'
 ```
+
+You can download one of them 
+
+     rgb = rd.readArtifact(a(79));
