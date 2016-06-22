@@ -7,7 +7,7 @@
 * [Connecting](https://github.com/isetbio/RemoteDataToolbox/wiki/Connecting)
 * [Downloading (ISETBIO)](https://github.com/isetbio/RemoteDataToolbox/wiki/ISETBIO-downloads)
 * [List paths and artifacts](https://github.com/isetbio/RemoteDataToolbox/wiki/Listing)
-* [Web browsing](https://github.com/isetbio/RemoteDataToolbox/wiki/Browsing)
+* [Web browsing](https://github.com/isetbio/RemoteDataToolbox/wiki/Web-Browsing)
 * [Methods Overview](https://github.com/isetbio/RemoteDataToolbox/wiki/Methods-Overview)
 
 ### AWS
