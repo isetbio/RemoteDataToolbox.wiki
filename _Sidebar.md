@@ -6,8 +6,7 @@
 ### Using RDT 
 * [Connecting](https://github.com/isetbio/RemoteDataToolbox/wiki/Connecting)
 * [Downloading (ISETBIO)](https://github.com/isetbio/RemoteDataToolbox/wiki/ISETBIO-downloads)
-* [List artifacts](https://github.com/isetbio/RemoteDataToolbox/wiki/Listing)
-* [List all remote paths](https://github.com/isetbio/RemoteDataToolbox/wiki/Listing)
+* [List paths and artifacts](https://github.com/isetbio/RemoteDataToolbox/wiki/Listing)
 * [Web browsing](https://github.com/isetbio/RemoteDataToolbox/wiki/Browsing)
 * [Methods Overview](https://github.com/isetbio/RemoteDataToolbox/wiki/Methods-Overview)
 
