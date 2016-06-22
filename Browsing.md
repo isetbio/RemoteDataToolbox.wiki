@@ -5,7 +5,7 @@ The Maven site can be explored through a browser in two ways.  There is a the st
 
 The standard browser will open (by default) to the current remote path. 
 
-    rd.crp('/resources/scenes/hyperspectral')
+    rd.crp('/resources/scenes/hyperspectral');
     rd.openBrowser;
 
 There is a fancy browser interface that lets you interact with the Artifacts and their properties.  Harder to understand at first, but gives you more ability to edit (if you are credentialed).
