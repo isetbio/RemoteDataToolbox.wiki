@@ -48,4 +48,4 @@ ans =
 
 You can download one of them 
 
-     rgb = rd.readArtifact(a(1));
+     rgb = rd.readArtifact(a(1),'type','jpg');
