@@ -14,7 +14,7 @@ You can search for artifacts using fuzzy matching on text.
     fprintf('\n***\n%d artifacts returned\n***\n',length(a));
     disp(T);
 
-Or
+In this case notice that we get multiple file types
 
     rd = RdtClient('isetbio');
     txt = 'scene1';
