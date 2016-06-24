@@ -3,7 +3,7 @@
 You can search for artifacts using fuzzy matching on text.
 
     rd = RdtClient('vistasoft');
-    txt = 'mrInit_params';
+    txt = 'mrInit_p';
     a = rd.searchArtifacts(txt);
     
     fprintf('\n***\n%d artifacts returned\n***\n',length(a));
