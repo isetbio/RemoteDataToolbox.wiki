@@ -28,7 +28,7 @@ In this case notice that we get multiple file types
     fprintf('\n***\n%d artifacts returned\n***\n',length(a));
     disp(T);
 
-You can restrict by file type this way
+You can restrict the search for specific file types
 
     a = rd.searchArtifacts(txt,'type','jpg');
     
