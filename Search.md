@@ -28,3 +28,14 @@ In this case notice that we get multiple file types
     fprintf('\n***\n%d artifacts returned\n***\n',length(a));
     disp(T);
 
+You can restrict by file type this way
+
+    a = rd.searchArtifacts(txt,'type','jpg');
+    
+    aStr = struct2cell(a);
+    ID = aStr(1,1,:); ID = squeeze(ID);
+    RemPath = aStr(5,1,:);RemPath = squeeze(RemPath);
+    Type = aStr(7,1,:);Type = squeeze(Type);
+    T = table(ID,Type,RemPath);
+    fprintf('\n***\n%d artifacts returned\n***\n',length(a));
+    disp(T);
