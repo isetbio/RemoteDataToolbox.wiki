@@ -31,21 +31,21 @@ If you just want the 'mat' files or the 'jpg' files use
 The array of artifacts look like this:
 
 ```
->> a(79)
+>> a(1)
 
 ans = 
 
-      artifactId: 'StanfordTowerPFilter'
+      artifactId: 'SanFranciscoPFilter'
      description: ''
        localPath: ''
             name: ''
       remotePath: 'resources/scenes/hyperspectral/stanford_database/landscape'
     repositoryId: 'isetbio'
             type: 'jpg'
-             url: [1x151 char]
+             url: [1x149 char]
          version: '1'
 ```
 
 You can download one of them 
 
-     rgb = rd.readArtifact(a(79));
+     rgb = rd.readArtifact(a(1));
