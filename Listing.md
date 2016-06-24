@@ -20,7 +20,7 @@ This returns every files as an artifact
 
 ```
 rd = RdtClient('isetbio');
-rd.crp('/resources/scenes/hyperspectral/stanford_database');
+rd.crp('/resources/scenes/hyperspectral/stanford_database/landscape');
 a = rd.listArtifacts('print',true);
 ```
 
