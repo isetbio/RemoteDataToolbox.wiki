@@ -21,3 +21,9 @@ You can restrict the search for specific file types
     a = rd.searchArtifacts(txt,'type','jpg');
     rdtPrintArtifactTable(a);
 
+The search is not restricted to just the artifactId string
+
+    rd = RdtClient('isetbio');
+    txt = 'hyperspectral';
+    a = rd.searchArtifacts(txt,'type','mat');
+    rdtPrintArtifactTable(a);
