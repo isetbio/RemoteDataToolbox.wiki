@@ -24,6 +24,6 @@ You can restrict the search for specific file types
 The search is not restricted to just the artifactId string
 
     rd = RdtClient('isetbio');
-    txt = 'fruit';
+    txt = 'multiband';
     a = rd.searchArtifacts(txt,'type','mat');
     rdtPrintArtifactTable(a);
