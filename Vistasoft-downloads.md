@@ -1,10 +1,12 @@
 ### Vistasoft repository
 
-Vistasoft has a directory named rdt, at the top level, that contains the configuration file (rdt-config-vistasoft.json) needed to confifugre a remote data toolbox object.  When Vistasoft is on your path, you create the object using
+** Under construction **
+
+Vistasoft has a directory named rdt, at the top level. That directory contains the configuration file (rdt-config-vistasoft.json) needed to configure a remote data toolbox object.  When Vistasoft is on your path, you create the object using
 
     rd = RdtClient('vistasoft')
 
-To browse the remote data for Vistasoft and AFQ  
+To browse the remote data for both Vistasoft and AFQ  
 
     rd.openBrowser
 
