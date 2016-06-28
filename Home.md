@@ -1,4 +1,4 @@
-The RemoteDataToolbox is a Matlab command line api to use for retrieving and storing files from a Maven/Archiva database.  We use the software to interact with a database we have set up on an Amazon Web Services (AWS) site. The software, designed by Ben Heasley, helps those of us working in Matlab to read and write files to that site.
+The RemoteDataToolbox is a Matlab command line api to use for retrieving and storing files from a Maven/Archiva database.  We use the software to interact with a database we have set up on an Amazon Web Services (AWS) site. The software, designed by Ben Heasly, helps those of us working in Matlab to read and write files to that site.
 
 The site currently contains several data sets that may be useful to vision scientists.  You can browse some of the data, particularly those pertaining to spectral radiance measurements of natural scenes, at the links below. We expect that the data set (and its documentation) will grow substantially over the next two years.
 
