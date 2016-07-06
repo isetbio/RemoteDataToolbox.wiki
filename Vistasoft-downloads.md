@@ -1,16 +1,14 @@
 ### Vistasoft repository
 
-** Under construction **
+We have started to use the Remote Data Toolbox with Vistasoft.  Specifically, Jon Winawer has now modified the integrated testing code to pull down data sets from the 'vistasoft' rdt site.  Thus, if you run the testing software, you are using the Remote Data Toolbox (RDT).
 
-Vistasoft has a directory named rdt, at the top level. That directory contains the configuration file (rdt-config-vistasoft.json) needed to configure a remote data toolbox object.  When Vistasoft is on your path, you create the object using
+For the moment, to use the RDT you must have that repository pulled to your computer and placed on your Matlab path. That set of directories has the core functionality.  The few specific features that are unique to Vistasoft are in the top-level Vistasoft directory named rdt. That directory contains the configuration file (rdt-config-vistasoft.json) needed to configure a remote data toolbox object for Vistasoft. 
 
     rd = RdtClient('vistasoft')
 
-To browse the remote data for both Vistasoft and AFQ  
+We expect to extend the usage of the RDT from core vistasoft to include other tools, such as AFQ, LiFE, and mRQ. At present, we have placed Vistasoft and AFQ on the site.  From Matlab, after creating the rd client, you can browse the site with the command
 
     rd.openBrowser
-
-The 'vistadata' remote path includes the validation data we use for Vistasoft.  The AFQ remote path contains AFQ templates and example data sets.
 
 ### Vistasoft
 
