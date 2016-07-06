@@ -1,6 +1,6 @@
 ### Vistasoft repository
 
-We have started to use the Remote Data Toolbox with Vistasoft.  Specifically, Jon Winawer has now modified the integrated testing code to pull down data sets from the 'vistasoft' rdt site.  Thus, if you run the testing software, you are using the Remote Data Toolbox (RDT).
+We have started to use the Remote Data Toolbox with Vistasoft.  Specifically, Jon Winawer modified the integrated testing code to pull down data sets from the 'vistasoft' rdt site.  Thus, if you run the testing software, you are using the Remote Data Toolbox (RDT).
 
 For the moment, to use the RDT you must have that repository pulled to your computer and placed on your Matlab path. That set of directories has the core functionality.  The few specific features that are unique to Vistasoft are in the top-level Vistasoft directory named rdt. That directory contains the configuration file (rdt-config-vistasoft.json) needed to configure a remote data toolbox object for Vistasoft. 
 
@@ -12,8 +12,17 @@ We expect to extend the usage of the RDT from core vistasoft to include other to
 
 ### Vistasoft
 
+To see the RDT being used with the integrated testing, you can have a look at the very simple functions
+
+    mrtGetValididationData
+    
+    mrtInstallSampleData
+    
+These bring down the validation data set to your local computer.
+
 #### Matlab files
 
+See 
 #### '.nii.gz' files
 
 #### bvec and bval files
