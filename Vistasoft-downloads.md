@@ -19,16 +19,28 @@ When you run the mrvTest routines, it now depends on the RDT.  To run that routi
 
 It also runs for 'diffusion' and 'anatomy'.
 
-To see the RDT being used with the integrated testing, you can have a look at the very simple functions `mrtGetValididationData;  mrtInstallSampleData'
-    
-These scripts copy data sets to your local computer.
+These scripts perform some simple copy of RDT data to your local machine
+    mrtGetValididationData;  
+    mrtInstallSampleData
 
-#### Matlab files
-
-See 
 #### '.nii.gz' files
 
-#### bvec and bval files
+Typically, we download and read NIfTI files using this method
+
+    % Here they are.  Vistasoft has a lot of nii.gz files in general
+    a = rd.listArtifacts('print',true,'type','gz');
+
+    % Here is the download with the destination specified
+    dFolder = fullfile(vistaRootPath,'local');
+    fname = rd.readArtifact(a(1),'destinationFolder',dFolder);
+
+    % But the file that is written out is good
+    disp(fname)
+
+    % And niftiRead works on the downloaded fname.
+    ni = niftiRead(fname)
+
+You can also find bvec and bval files
 
 ### AFQ
 
@@ -37,12 +49,10 @@ To list the remote AFQ data paths
     rd.crp('/AFQ/data');
     rd.listRemotePaths('print',true);
 
-And here are the mat-files that are templates
+And here are the template files (mat-files) stored at the site
 
     rd.crp('/AFQ/templates');
     rd.listArtifacts('print',true);
-
-#### Mat files
 
 AFQ has an important mat-file 'afq.mat'.  You can read it this way
 
