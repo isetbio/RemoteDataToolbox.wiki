@@ -20,6 +20,7 @@ When you run the mrvTest routines, it now depends on the RDT.  To run that routi
 It also runs for 'diffusion' and 'anatomy'.
 
 These scripts perform some simple copy of RDT data to your local machine
+
     mrtGetValididationData;  
     mrtInstallSampleData
 
