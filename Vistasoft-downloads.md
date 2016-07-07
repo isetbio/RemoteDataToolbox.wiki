@@ -23,7 +23,7 @@ These scripts perform some simple copy of RDT data to your local machine
     mrtGetValididationData;  
     mrtInstallSampleData
 
-#### '.nii.gz' files
+####  Diffusion and NIfTI files 
 
 Typically, we download and read NIfTI files using this method
 
@@ -60,10 +60,6 @@ AFQ has an important mat-file 'afq.mat'.  You can read it this way
     d = rd.readArtifact('afq','type','mat');
     afq = d.afq;
 
-
-#### Templates
-
-#### Example subject data
 
 
 
