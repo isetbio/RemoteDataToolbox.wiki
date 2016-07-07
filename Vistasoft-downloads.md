@@ -18,7 +18,7 @@ To see the RDT being used with the integrated testing, you can have a look at th
     
     mrtInstallSampleData
     
-These bring down the validation data set to your local computer.
+These scripts copy data sets to your local computer.
 
 #### Matlab files
 
