@@ -12,11 +12,14 @@ We expect to extend the usage of the RDT from core vistasoft to include other to
 
 ### Vistasoft
 
-To see the RDT being used with the integrated testing, you can have a look at the very simple functions
+When you run the mrvTest routines, it now depends on the RDT.  To run that routine for the bold data, you would type
 
-    mrtGetValididationData
-    
-    mrtInstallSampleData
+    logfile = mrvTest([], 'bold');
+    edit(logfile)
+
+It also runs for 'diffusion' and 'anatomy'.
+
+To see the RDT being used with the integrated testing, you can have a look at the very simple functions `mrtGetValididationData;  mrtInstallSampleData'
     
 These scripts copy data sets to your local computer.
 
