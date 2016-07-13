@@ -5,7 +5,7 @@ To upload requires that you have a password on the Remote Data site.  You can si
 
 This will bring up a window that asks you for your name and password.  When you are credentialed, this rd object will remember that you are signed in.
 
-### Uploading a directory
+### Uploading multiple files
 
 We can upload a collection of files within a directory using the publishArtifacts function. In this approach, we place a collection of files in a local folder.  We then specify the remote path where the files should be stored.  The command to upload is 'publishArtifacts' (note the 's' at the end).  
 
