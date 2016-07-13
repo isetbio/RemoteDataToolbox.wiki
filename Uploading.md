@@ -45,5 +45,5 @@ Note that there is no 's' at the end.  You can still specify the parameter value
 Here is an example
 
      rd.crp('/isetbio/data/istim');
-     artifact = obj.publishArtifact('barMovie.mat');
+     artifact = rd.publishArtifact('barMovie.mat');
 
