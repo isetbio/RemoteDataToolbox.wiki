@@ -26,7 +26,7 @@ Rather than using the rd.crp() command, you can specify the upload path as a par
 
 If this is the 2nd version of the data you would like to upload, you can use
 
-    rd.publishArtifacts(fullPathFolder,'remotePath','/isetbio/<remote path>','version','2');
+    rd.publishArtifacts(fullPathFolder,'remotePath','/your/upload/path','version','2');
 
 Note that the version is a string, not a number.
 
