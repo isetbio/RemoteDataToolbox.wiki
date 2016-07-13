@@ -9,7 +9,7 @@ This will bring up a window that asks you for your name and password.  When you 
 
 Frequently, we create a collection of files, store them in a directory, and then upload the collection of files to the remote site.  To do this upload, we need to specify the local folder with files and the remote path where the files should be stored.  The command to do this is 'publishArtifacts' (note the 's' at the end).  
 
-    artifact = obj.publishArtifacts(fullPathFolder)
+    artifact = rd.publishArtifacts(fullPathFolder)
     %   ( ... 'remotePath', remotePath) remotePath instead of pwrp()
     %   ( ... 'version', version) version instead of default '1'
     %   ( ... 'type', type) restrict to type
