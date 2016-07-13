@@ -30,7 +30,7 @@ Finally, if this is the 2nd version of the data you would like to upload, you ca
 
 Note that the version is a string, not a number.
 
-### Uploading a file
+### Uploading a single file
 
 When you upload a file, you must specify the full file path and the remote path.  In this case, use the publishArtifact command.
 
