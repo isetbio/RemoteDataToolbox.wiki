@@ -9,6 +9,7 @@
 * [Downloading (VISTASOFT)](https://github.com/isetbio/RemoteDataToolbox/wiki/VISTASOFT-downloads)
 * [List paths and artifacts](https://github.com/isetbio/RemoteDataToolbox/wiki/Listing)
 * [Search for artifacts](https://github.com/isetbio/RemoteDataToolbox/wiki/Search)
+* [Uploading](https://github.com/isetbio/RemoteDataToolbox/wiki/Uploading)
 * [Web browsing](https://github.com/isetbio/RemoteDataToolbox/wiki/Web-Browsing)
 * [Methods Overview](https://github.com/isetbio/RemoteDataToolbox/wiki/Methods-Overview)
 
