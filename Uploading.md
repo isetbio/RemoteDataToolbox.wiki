@@ -32,11 +32,11 @@ Note that the version is a string, not a number.
 
 ### Uploading a file
 
-When you upload a file, you must choose also specify the file and the remote path. Hence, the procedure looks like this:
+When you upload a file, you must specify the full file path and the remote path.
 
      artifact = obj.publishArtifact(fullPathFile);
 
-Note that there is no 's' at the end.  You can still specify the parameter value pairs
+Note that there is no 's' at the end of publishArtifact.  You can specify these parameter value pairs
 
      %   ( ... 'remotePath', remotePath) remotePath instead of pwrp()
      %   ( ... 'artifactId', artifactId) artifactId instead of name
@@ -48,4 +48,8 @@ Here is an example
      fullPathFile = fullfile(pwd,'barMovie.mat');
      artifact = rd.publishArtifact(fullPathFile);
 
+which is equivalent to
+
+     fullPathFile = fullfile(pwd,'barMovie.mat');
+     artifact = rd.publishArtifact(fullPathFile,'remotePath','/resources/data/istim');
 
