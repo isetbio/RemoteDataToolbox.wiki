@@ -34,7 +34,7 @@ Note that the version is a string, not a number.
 
 When you upload a file, you must choose also specify the file and the remote path. Hence, the procedure looks like this:
 
-     artifact = obj.publishArtifact(file);
+     artifact = obj.publishArtifact(fullPathFile);
 
 Note that there is no 's' at the end.  You can still specify the parameter value pairs
 
@@ -45,5 +45,7 @@ Note that there is no 's' at the end.  You can still specify the parameter value
 Here is an example
 
      rd.crp('/isetbio/data/istim');
-     artifact = rd.publishArtifact('barMovie.mat');
+     fullPathFile = fullfile(pwd,'barMovie.mat');
+     artifact = rd.publishArtifact(fullPathFile);
+
 
