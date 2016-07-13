@@ -16,7 +16,7 @@ Frequently, we create a collection of files, store them in a directory, and then
 
 To upload the Matlab files in a local folder to a remote path, the general command might be
 
-    rd.crp('/isetbio/your/upload/path');
+    rd.crp('/your/upload/path');
     fullPathFolder = fullfile(pwd,'localFolder');
     rd.publishArtfacts(fullPathFolder,'type','mat');
 
