@@ -7,24 +7,24 @@ This will bring up a window that asks you for your name and password.  When you 
 
 ### Uploading a directory
 
-Frequently, we create a collection of files, store them in a directory, and then upload the collection of files to the remote site.  To do this upload, we need to specify the local folder with files and the remote path where the files should be stored.  The command to do this is 'publishArtifacts' (note the 's' at the end).  
+We can upload a collection of files within a directory using the publishArtifacts function. In this approach, we place a collection of files in a local folder.  We then specify the remote path where the files should be stored.  The command to upload is 'publishArtifacts' (note the 's' at the end).  
 
     artifact = rd.publishArtifacts(fullPathFolder)
     %   ( ... 'remotePath', remotePath) remotePath instead of pwrp()
     %   ( ... 'version', version) version instead of default '1'
     %   ( ... 'type', type) restrict to type
 
-To upload the Matlab files in a local folder to a remote path, the general command might be
+You can place different file types within the folder, but only upload one type or another.  For example, to upload the Matlab files in a local folder to a remote path, the general command might be
 
     rd.crp('/your/upload/path');
     fullPathFolder = fullfile(pwd,'localFolder');
     rd.publishArtfacts(fullPathFolder,'type','mat');
 
-Rather than using the rd.crp() command, you can specify the upload path as a parameter
+Also, rather than using the rd.crp() command, you can specify the upload path as a parameter
 
     rd.publishArtifacts(fullPathFolder,'remotePath','/isetbio/<remote path>');
 
-If this is the 2nd version of the data you would like to upload, you can use
+Finally, if this is the 2nd version of the data you would like to upload, you can use
 
     rd.publishArtifacts(fullPathFolder,'remotePath','/your/upload/path','version','2');
 
@@ -32,7 +32,7 @@ Note that the version is a string, not a number.
 
 ### Uploading a file
 
-When you upload a file, you must specify the full file path and the remote path.
+When you upload a file, you must specify the full file path and the remote path.  In this case, use the publishArtifact command.
 
      artifact = obj.publishArtifact(fullPathFile);
 
