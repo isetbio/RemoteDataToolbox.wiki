@@ -11,7 +11,7 @@ Then on the left, choose `Repositories`, then `Add`.  You will see a form that l
 [[https://github.com/isetbio/RemoteDataToolbox/blob/master/images/create-archiva-repo-screen-shot.png]]
 
 It's a beast.  But you only need to fill in a few fields:
- - **Id** -- just use the name of the repository
+ - **Id** -- just use the name of the repository, like "temporalFittingEngine"
  - **Name** -- just use the name of the repository
  - **Directory** -- just use the name of the repository
  - **Releases** -- probably good to check it
