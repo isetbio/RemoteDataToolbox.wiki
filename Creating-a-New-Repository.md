@@ -8,4 +8,4 @@ To create a new repository, you must log in using the Archiva web interface.
 
 Then on the left, choose `Repositories`, then `Add`.  You will see a form that looks like this:
 
-[[]]
+[[https://github.com/isetbio/RemoteDataToolbox/blob/master/images/create-archiva-repo-screen-shot.png]]
