@@ -30,7 +30,7 @@ I attempted to use standard AWS components wherever possible, and to avoid idios
 
 But there's still a lot of AWS jargon involved, like "Elastic this" and "Elastic that".  Here is an overview diagram which may help the reader deal with the jargon below.
 
-![AWS and Web components of Archiva deployment](https://ac8bb3f99e28885d2d1e2b3d8576384887941254.googledrive.com/host/0By_7CECoMT24Mk5XVV95UlB3VEk/archiva-aws-deployment.png)
+[[https://github.com/isetbio/RemoteDataToolbox/blob/master/images/archiva-aws-deployment.png]]
 
 # Docker
 We are deploying Archiva via Docker.  Here is the [Dockerfile on GitHub](https://github.com/benjamin-heasly/archiva-docker).
