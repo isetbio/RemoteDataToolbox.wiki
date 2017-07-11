@@ -14,7 +14,7 @@ Describe the directory notion
       resources/scenes
 ```
 
-###List remote paths 
+### List remote paths 
 
 (seems to list them all, wherever the current path is)
 
@@ -23,7 +23,7 @@ Describe the directory notion
     ans = 
       resources/data/cones
 
-###List artifacts
+### List artifacts
 
 The RemoteDataToolbox refers to files as 'artifacts.' Files with the same base file name are typically stored together. Thus, there might be a Matlab file (scene1.mat) and a jpg file (scene1.jpg).  They are counted as part of the same artifact (scene1). Furthermore, there might be several versions of scene1 ('version' is a string).
 
@@ -67,7 +67,7 @@ In each of these examples, I set 'printID' to true in order to generate the prin
 * 'version', string    - Select these versions
 * 'pageSize', int      - Return no more than this many
 
-###Examples
+### Examples
 ```
 rp = '/resources/scenes/hyperspectral/stanford_database';
 a = rd.listArtifacts('remotePath',rp,'type','mat');
