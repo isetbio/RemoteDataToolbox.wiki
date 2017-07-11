@@ -93,17 +93,17 @@ fprintf('%d artifacts are returned',length(a));
 a(10)
 ```
 
-###Read artifacts
+### Read artifacts
 
-###Publish artifacts
+### Publish artifacts
 
 **Open Browser**
 
 'whichURLorArtifact' - brings you to the artifact you request
 'fancy' - Use the fancy browser facility on the site.  But we just take you to the site root, not a specific artifact
 
-###credentialsDialog
+### credentialsDialog
 
-###disp
+### disp
 Print object parameters to the command window
 
