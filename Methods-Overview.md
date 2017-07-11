@@ -97,7 +97,7 @@ a(10)
 
 ### Publish artifacts
 
-**Open Browser**
+### Open Browser
 
 'whichURLorArtifact' - brings you to the artifact you request
 'fancy' - Use the fancy browser facility on the site.  But we just take you to the site root, not a specific artifact
