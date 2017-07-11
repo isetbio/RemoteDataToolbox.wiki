@@ -99,7 +99,7 @@ a(10)
 
 ### Remote delete artifacts
 
-See rdtRemoteDeletePaths or some such
+See rdtDeleteArtifacts and related in the api/artifacts folder.  I am not sure these are properly exposed in the RdtClient, but I haven't checked carefully enough.
 
 ### Open Browser
 
