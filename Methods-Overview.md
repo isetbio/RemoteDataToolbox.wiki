@@ -97,6 +97,10 @@ a(10)
 
 ### Publish artifacts
 
+### Remote delete artifacts
+
+See rdtRemoteDeletePaths or some such
+
 ### Open Browser
 
 'whichURLorArtifact' - brings you to the artifact you request
