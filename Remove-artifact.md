@@ -1,7 +1,6 @@
 
-The RdtClient method removeArtifacts is used to delete artifacts from the remote server.
-
-A simple script that uploads an artifact and deletes it is in examples/t_rdtRemove.m.
+The RdtClient method **removeArtifacts** deletes an artifact from the remote server.
+A script that uploads an artifact and deletes it is examples/t_rdtRemove.m.
 ```
 %login
 rd = RdtClient('isetbio');
