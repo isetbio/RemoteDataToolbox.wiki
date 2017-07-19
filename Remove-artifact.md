@@ -2,7 +2,7 @@
 The RdtClient method **removeArtifacts** deletes an artifact from the remote server.
 A script that uploads an artifact and deletes it is examples/t_rdtRemove.m.
 ```
-%login
+%% login
 rd = RdtClient('isetbio');
 rd.credentialsDialog;
 
