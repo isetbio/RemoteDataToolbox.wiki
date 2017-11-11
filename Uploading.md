@@ -34,7 +34,7 @@ Note that the version is a string, not a number.
 
 When you upload a file, you must specify the full file path and the remote path.  In this case, use the publishArtifact command.
 
-     artifact = obj.publishArtifact(fullPathFile);
+     artifact = rd.publishArtifact(fullPathFile);
 
 Note that there is no 's' at the end of publishArtifact.  You can specify these parameter value pairs
 
