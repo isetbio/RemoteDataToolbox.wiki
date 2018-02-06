@@ -5,6 +5,51 @@ Clone (or pull) the latest code for the Remote Data Toolbox with Git:
 
 Add the `RemoteDataToolbox` folder and sub-folders to your Matlab path.
 
+For most people, this is all you will have to do.
+
+### Java
+In some cases, as the software evolved, we had to deal with java versions. The modern gradle software requires at least java 7 and perhaps even 9. We had difficulty managing the java install on MacOS (for some reason the standard download left the old java in place when we tried downloading and installing java from the Oracle web-site. 
+
+The successful method was to use [brew to install java](https://stackoverflow.com/questions/24342886/how-to-install-java-8-on-mac).  Use this command
+
+    brew cask install java
+
+Installation requires the su password, but it produces this output upon success.  
+
+```
+==> Caveats
+This Cask makes minor modifications to the JRE to prevent issues with
+packaged applications, as discussed here:
+
+  https://bugs.eclipse.org/bugs/show_bug.cgi?id=411361
+
+If your Java application still asks for JRE installation, you might need
+to reboot or logout/login.
+
+Installing this Cask means you have AGREED to the Oracle Binary Code
+License Agreement for Java SE at
+
+  https://www.oracle.com/technetwork/java/javase/terms/license/index.html
+
+==> Satisfying dependencies
+==> Downloading http://download.oracle.com/otn-pub/java/jdk/9.0.4+11/c2514751926b4512b076cc82f959763f/jdk-9.0.4_osx-x64_bin.dmg
+######################################################################## 100.0%
+==> Verifying checksum for Cask java
+==> Installing Cask java
+==> Running installer for java; your password may be necessary.
+==> Package installers may write to any location; options such as --appdir are ignored.
+==> installer: Package name is JDK 9.0.4
+==> installer: Upgrading at base path /
+==> installer: The upgrade was successful.
+🍺  java was successfully installed!
+```
+To verify you can type
+```
+java -version
+java version "9.0.4"
+Java(TM) SE Runtime Environment (build 9.0.4+11)
+Java HotSpot(TM) 64-Bit Server VM (build 9.0.4+11, mixed mode)
+```
 ### Test the installation
 
 If you are an ISETBIO user, try running the the code in the  [Connecting](https://github.com/isetbio/RemoteDataToolbox/wiki/Connecting) and [Downloading (ISETBIO)](https://github.com/isetbio/RemoteDataToolbox/wiki/ISETBIO-downloads) sections.
