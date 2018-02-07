@@ -8,9 +8,7 @@ Add the `RemoteDataToolbox` folder and sub-folders to your Matlab path.
 For most people, this is all you will have to do.
 
 ### Java
-In some cases, as the software evolved, we had to deal with java versions. The modern gradle software requires at least java 7 and perhaps even 9. We had difficulty managing the java install on MacOS (for some reason the standard download left the old java in place when we tried downloading and installing java from the Oracle web-site. 
-
-The successful method was to use [brew to install java](https://stackoverflow.com/questions/24342886/how-to-install-java-8-on-mac).  Use this command
+In some cases, as the software evolved, we had to deal with compatibility between gradle and java versions. The modern gradle software requires at least java 7 and perhaps even 9. We had difficulty doing the java install on MacOS, but what worked was using [brew to install java](https://stackoverflow.com/questions/24342886/how-to-install-java-8-on-mac).  
 
     brew cask install java
 
