@@ -8,7 +8,11 @@ Add the `RemoteDataToolbox` folder and sub-folders to your Matlab path.
 For most people, this is all you will have to do.
 
 ### Java
-In some cases, as the software evolved, we had to deal with compatibility between gradle and java versions. The modern gradle software requires at least java 7 and perhaps even 9. We had difficulty doing the java install on MacOS, but what worked was using [brew to install java](https://stackoverflow.com/questions/24342886/how-to-install-java-8-on-mac).  
+In some cases, as the software evolved, we had to deal with compatibility between gradle and java versions. The modern gradle software requires at least java 8 and perhaps even 9. 
+
+#### MAC
+
+We had difficulty doing the java install on MacOS, but what worked was using [brew to install java](https://stackoverflow.com/questions/24342886/how-to-install-java-8-on-mac).  
 
     brew cask install java
 
@@ -48,6 +52,20 @@ java version "9.0.4"
 Java(TM) SE Runtime Environment (build 9.0.4+11)
 Java HotSpot(TM) 64-Bit Server VM (build 9.0.4+11, mixed mode)
 ```
+
+#### Linux
+
+LMP to fix this up
+
+We needed to
+
+    sudo apt-get install openjdk-8
+
+If you are on an older version of Ubuntu (than 14.10) you need to add a repository
+
+    MICHAEL TO ADD
+
+
 ### Test the installation
 
 If you are an ISETBIO user, try running the the code in the  [Connecting](https://github.com/isetbio/RemoteDataToolbox/wiki/Connecting) and [Downloading (ISETBIO)](https://github.com/isetbio/RemoteDataToolbox/wiki/ISETBIO-downloads) sections.
