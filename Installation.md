@@ -55,16 +55,23 @@ Java HotSpot(TM) 64-Bit Server VM (build 9.0.4+11, mixed mode)
 
 #### Linux
 
-LMP to fix this up
+On linux you will need to make sure that you have `openjdk-8` installed and configured. The way you do this depends upon your distribution of linux. 
 
-We needed to
+For Ubuntu distros >= 14.10:
 
-    sudo apt-get install openjdk-8
+```bash
+sudo apt-get install openjdk-8
+```
 
-If you are on an older version of Ubuntu (than 14.10) you need to add a repository
+For Ubuntu distros <14.10 (tested with 14.04):
 
-    MICHAEL TO ADD
-
+```bash
+sudo add-apt-repository ppa:openjdk-r/ppa
+sudo apt-get update
+sudo apt-get install openjdk-8-jdk
+sudo update-alternatives --config java
+sudo update-alternatives --config javac
+```
 
 ### Test the installation
 
